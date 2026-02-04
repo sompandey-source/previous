@@ -1,0 +1,3480 @@
+DEVELOPMENT OF DAMAC LAGOONS
+PARCEL – 03, ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823)
+DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES
+LTH-5H-E & LTH-4H-M)
+MEP WORKS
+V 3
+OLUME
+BILLS OF QUANTITIES
+JUNE 2023
+Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILLS OF QUANTITIES
+CONTENT
+Page
+PREAMBLES P/1 - P/34
+BILL NO. 1 GENERAL REQUIREMENTS B1/1 - B1/10
+BILL NO. 2 TOWNHOUSE LTH-5H-E B2/S/1
+BILL NO. 3 TOWNHOUSE LTH-4H-M B3/S/1
+GENERAL SUMMARY GS/1
+JUNE 2023 - i - Rev.00PREAMBLESDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY
+1.1 Foreword
+1.1.1 The Tenderer is advised to carefully comprehend his contractual obligations under the
+provisions of the Tender / Contract Documents and fully understand the proposed Scope of
+Works.
+1.1.2 It is the Tenderer’s responsibility to insert the correct rates against each item in the unit rate
+column of the Bills of Quantities. Omitted items or incorrectly inserted rates shall be the sole
+responsibility of the Contractor.
+1.1.3 The quantities inserted against items in the Bill of Quantities are estimated quantities for the
+Works for the purpose of Tender evaluation upon the award of the Contract, the priced Bill
+of Quantities shall only be used for evaluating interim payments due to the Contractor, and as
+a schedule of rates for establishing the value of variations.
+1.1.4 These Preamble clauses shall be read in conjunction with the Conditions of Contract, Contract
+Drawings, Specifications, and other documents forming part of Contract, and shall be taken
+as mutually explanatory of one another.
+1.1.5 Any item of work shown or mentioned in any of the Contract Documents but not shown or
+mentioned in the remaining documents shall be considered as part of the Works and its cost
+is deemed to be covered under the lump sum price submitted by the Contractor, unless it is
+clearly indicated as to be carried out by others.
+1.1.6 For the purpose of these Preambles, the section titles of CSI Master Format 2010, with
+additions, have been adopted. Tenderers are advised to relate these Preambles with the
+relevant and applicable items in the Bills of Quantities for the pricing of the same.
+1.1.7 These Bills of Quantities, including all notes and instructions and these preambles form an
+integral part of the Contract Documents. The descriptions contained in the Bills of Quantities
+for each item are not necessarily complete. The Contractor is referred to the Conditions of
+Contract and other Documents, Specifications and Drawings as well as relevant Standards
+and Codes of Practice for further information. No claims or variation shall be considered on
+account of the Contractor’s failure to comply with this provision.
+1.1.8 These preambles are to be read in conjunction with the item descriptions given in the pricing
+sections of these Bills of Quantities and shall apply wherever relevant, As described means
+as described in the Specifications and/or the Contract Drawings.
+1.1.9 The Contractor shall not use these Bills of Quantities to produce the programme that has to
+be submitted in accordance with Clause 14 of the Condition of Contract or for the purposes
+of ordering materials or arranging sub-contracts. The references for the formation of such
+documents shall be the Drawings, Specification and instructions, if any, issued by the
+Engineer
+June 2023 - P/1 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.2 Work Executed under the Contract
+1.2.1 All works indicated on the Contract drawings and/or described in the Contract Documents are
+to be executed under the Contract unless specifically instructed otherwise in writing by the
+Engineer.
+1.2.2 Any item priced in the BOQ but not executed or applicable at site shall be deleted
+from BOQ and contract price accordingly
+1.3 Fixed Lump Sum Contract
+1.3.1 This Contract is a Fixed Price Lump Sum Contract and shall not be subject to re-measurement
+except where specifically provided for in the Contract and where quantities are indicated to
+be “Provisional”. The quantities inserted against items in the Bill of Quantities are estimated
+quantities of the works for the purpose of Tender evaluation, and the Tenderer shall be deemed
+to have checked and verified such quantities, hence satisfied himself as to the accuracy of the
+quantities (except for Provisional items) and to have included in the Contract price for all
+variance in measurement he considers necessary in the compilation of his Tender price prior
+to the submission of his tender. Upon the award of the contract, the priced Bill of Quantities
+shall be used solely for evaluating interim payments due to the Contractor, and as a schedule
+of rates for establishing the value of variations.
+1.3.2 The Conditions of Contract applicable to this Contract shall be the Conditions of Contract for
+Works of Civil Engineering Construction (Fourth Edition 1987) reprinted in 1992 with further
+amendments as prepared by Federation Internationale Des Ingenieurs-Conseils (FIDIC)
+(General Conditions – Part I), and amended or supplemented by Conditions of Particular
+Application (Conditions of Contract – Part II) including Instruction to Tenderers and
+Appendixes as included in Volume 1 – Tender & Contract Conditions.
+1.4 Provisional Quantities
+1.4.1 Where quantities are indicated to be “Provisional” they shall be re-measured in accordance
+with these measurement rules. The value of work for the actual quantities as measured shall
+be paid to the Contractor at the rates inserted by him in the Bill of Quantities and the Contract
+Price shall be adjusted accordingly.
+1.5 Discrepancies
+1.5.1 In the event of there being any discrepancies between details on drawings, descriptions in
+specification and descriptions in the Bill of Quantities, and or any other Contract documents,
+then the rates and pricing shall be deemed to relate to the documents order of precedence set
+out in the Contract Conditions, in particular the Priority of Contract Documents. Any
+discrepancy arising in terms of these Preambles and the items contained within the Bill of
+Quantities must be brought to the attention of the Engineer for his clarification prior to the
+submission of Tender.
+June 2023 - P/2 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.6 Construction Programme, Ordering Materials and Sub-Contract
+1.6.1 The Bills of Quantities shall not be used as a basis for construction programme or purpose of
+ordering materials or arranging sub-contracts. The Contractor is entirely responsible for
+assessing all drawings, specifications and instruction issued by the Engineer and no claim will
+be entertained in respect of the quantities contained in the Bills of Quantities being
+approximate and/or estimated.
+1.7 Method of Measurement And Classification
+1.7.1 The quantities in the Bill of Quantities are measured generally in accordance with the
+Principles of Measurement (International) for Works of Construction (June 1979) issued by
+The Royal Institution of Chartered Surveyors, 12 Great George Street, London SW1P 3AD,
+UK and amended to suit the Project requirements as set out in these Preambles. The provisions
+of these preambles shall take precedence over the provisions of the aforesaid Principles of
+Measurement document.
+1.7.2 The Bills of Quantities has been organised and structured based on the elemental classification
+as prescribed in the Construction Specification Institute (CSI), USA, and Classification for
+Building Specifications.
+1.7.3 All works shall be measured net, without any addition for laps.
+1.7.4 As described means as directed in the specifications and as detailed on drawings.
+1.7.5 Unless otherwise stated, no deductions shall be made from items required to be measured by
+area for voids of less than 1.00 m2.
+1.7.6 Generally, in setting down dimensions in the Bill of Quantities, the sequence is length - width
+-height. All measurements have been taken up or down to the nearest metre (or other units),
+and where exactly half metre (or other units) measurements result these have been taken up.
+1.7.7 The measurement of wall finishes is taken from floor to ceiling.
+June 2023 - P/3 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.8 Format of Descriptions
+1.8.1 In addition to common abbreviations the following have been adopted:
+AASHTO = Specifications issued by the American Association or State
+Highways and Transportation Officials
+AED = Arab Emirates Dirham
+ASTM = Specification issued by the American Society for Testing Materials
+BOQ = Bills of Quantities
+BS = Specification issued by the British Standard Institution (B.S.I.)
+C.P. = Code of Practice issued by B.S.I.
+CSI = Construction Specifications Institute USA
+CSC = Construction Specifications Canada
+Cont’d = Continued
+Day = Calendar day
+DEPT, Dept. = Department
+Dia. = Diameter
+Drg. = Drawing
+E.O. = Extra Over
+F.C. = Fiber Cement
+GRC = Glass Fiber Reinforced Concrete
+GRP = Glass Fiber Reinforced Plastics
+HDPE = High Density Polyethylene
+Hr. = Hour
+ISO = International Standards Organization
+Item = Composite measurement
+Kg = Kilogram
+June 2023 - P/4 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.8 Format of Descriptions (Cont’d)
+kWh = Kilowatt hour
+L.S. = Lump Sum
+m = Metre
+m2, m2, sq.m. = Square metre
+m3, m3, cu.m. = Cubic metre
+No. = Number
+N = Newton
+O.P.C. = Ordinary Portland Cement
+PE = Polyethylene
+POM(I) = Principles of Measurement (International) for works
+of construction dated June 1979 as published by the
+Royal Institution of Chartered Surveyors, London.
+Pr = Pair
+PC Rate = Prime Cost Rate
+PVC = Polyvinyl Chloride Plastic
+Qty. = Quantity
+Spec. = Specifications
+S.R.C. = Sulphate Resisting Cement
+T, tons = Metric ton
+1.9 Definitions
+1.9.1 “Approved”, “Directed”, “Selected” and similar expressions shall relate to Engineer’s
+decisions. Where a description refers the Tenderer to these expressions, the rate shall include
+for suitable quality materials and workmanship to a standard consistent with the Contract.
+1.9.2 “Falls”, “Slopes”, “Weathered” shall relate to item descriptions inclined from the horizontal
+in one plane.
+1.9.3 “Cross Falls”, “Cross Slopes”, “Cross Weathered” shall relate to item descriptions inclined
+from the horizontal in more than one plane.
+1.10 Pricing
+1.10.1 The Tenderer shall submit the detailed rate breakdowns for all priced items contained within
+the Bill of Quantities, indicating the allocation between labour, plant, materials,
+Subcontractors and Overhead & Profit together with the “Tender Submission”.
+June 2023 - P/5 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.10 Pricing (Cont’d)
+1.10.2 The Contractor will be required to provide the Engineer with a full and detailed Rate
+Breakdown within 48 hours of being so requested. The breakdown is to show the actual
+calculations of the General Requirements, Labour, Plant, Materials, Subcontractors cost of
+the works, the build-up of the measured rates with on-costs, overheads and profit and any
+other allowances used to arrive at the Tender Price.
+1.10.3 The Bill of Quantities shall be read in conjunction with the Conditions of Contract,
+Specification, Drawings and Employer’s Requirements and the Tenderer shall provide against
+the Bill rates or in the prices for the full scope of work covered by the Contract, no claim or
+variations shall be considered on account of the Tenderer’s failure to comply with this
+provision. The various documents collectively referred to herein as the Bill of Quantities shall
+jointly constitute the Bill of Quantities referred to in the Conditions of Contract and these
+preambles are to be read in conjunction with item descriptions in the Bill of Quantities.
+1.10.4 Lump sum values shall not be inserted where unit rates are applicable and the Tenderer shall
+ensure that identical items occurring in separate bills are not priced at different rates, unless
+this is the deliberate intention.
+1.10.5 The Tenderer shall check against the summaries that each copy of the Bill of Quantities is
+complete in the number of pages and in the reproduction of each page.
+1.10.6 The Tenderer’s unit rates, prices and extensions shall be entered clearly by hand, in black ink.
+1.10.7 Unit rates, prices and extensions shall be given in Arab Emirates Dirham (AED) unless
+otherwise noted in the Tender Documents
+1.10.8 Notwithstanding the provisions stated in the principles of measurement, the rate shall include
+for straight, curved, spherical or conical works, unless described otherwise or measured
+separately.
+1.10.9 The rate for each item must be comprehensive and must include for complying with the
+specifications, drawings and all obligations under the Contract including all matters and things
+necessary for the proper design (where applicable), construction, completion and maintenance
+of the Works. No claims for additional payment will be allowed for any error or
+misunderstanding by the Contractor of the Work involved.
+1.10.10 All items in the Bill of Quantities shall be deemed to have a monetary value, whether priced
+or unpriced. In the absence of a unit rate or price against any item, the cost shall be deemed
+to have been included elsewhere within the Contract Price and the work ascribed to that item
+shall be executed by the Contractor without any additional payment.
+June 2023 - P/6 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.10 Pricing (Cont’d)
+1.10.11 The descriptions in the Bill of Quantities may be incomplete and the Tenderer is referred to
+the Conditions of Contract including Tender/ Contract Drawings and Specification as well as
+relevant Standards and Codes of Practice for further information in respect of all the relevant
+descriptions, quality, dimensions, capacities, design parameters and the like as no claim or
+variation will be considered on account of the Contractor’s failure to do so.
+1.10.12 The prices and rates entered by the Contractor against items in the Bill of Quantities shall
+apply throughout the duration of the Contract and extend into the Defects Liability Period to
+the execution of these items in any location and except where otherwise provided for, to any
+additional work ordered by the Engineer and/ or the Employer.
+1.10.13 All measurements are net and the rates shall include for all laps, hooks, couplers, u-bars at the
+ends, etc., waste, working space and trade or traditional allowance unless specifically stated
+otherwise.
+1.10.14 The pricing of materials shall take account of the following:
+a. Pricing Preambles, drawings and specification shall apply reciprocally between the
+various sections of the works, unless otherwise described.
+b. Materials shall be of the specified quality and as accepted by the Statutory
+Authorities, unless otherwise described.
+c. All materials shall be transported, handled, stored and fixed in accordance with the
+printed instructions or recommendations of their manufacture or suppliers.
+d. Protection of completed work, all casing and temporary coverings and making good,
+cleaning and polishing and clearing away upon completion.
+1.10.15 Building paper, damp proof membrane, quilts and all non-rigid sheet materials shall include
+cutting or forming holes and notching and the extra labour turning up at edges and the like.
+1.10.16 Ducts shall include draw wires.
+1.10.17 Holes, mortices, pockets, grooves, chases and the like and items described as “built in” and
+“cast in” shall include making in its fullest sense and through, around, into, over and up to the
+items concerned.
+1.10.18 Items described as “cut” shall include general making good similarly
+1.10.19 Where the word “allow” is used, all costs, including the item cost and any other costs in
+connection thereto shall be the responsibility of the Contractor.
+1.10.20 No amendments shall be made to the issued Bill of Quantities descriptions or quantities,
+except under the ‘adjustments’ page at the end of each trade sections.
+June 2023 - P/7 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.11 Items to be Fully Inclusive
+1.11.1 The Bill of Quantities have been prepared in such a manner that the description of each item
+(which description shall imply reference to any heading or sub-heading, preamble or other
+clause or item which shall apply), shall be held to include for all that is necessary to fulfil the
+liabilities and obligations arising out of the performance of the Contract, including (but not
+limited to) the following:-
+a. Compliance with requirements of Local Municipality, local electricity and water
+authority, Telecommunication Company, and associated authority bodies which are
+not separately priced throughout the Bill of Quantities.
+b. Compliance with requirements of the Conditions of the Contract and other
+Documents, Drawings and Specification (which term shall be deemed to include any
+relevant Specification on Drawings) as well as relevant Standards and Codes of
+Practice, the Specification and for all obligation under the Contract including all
+matters and things necessary for the proper construction, completion and maintenance
+of the Works and/or any other items that are not separately priced throughout the Bill
+of Quantities.
+c. All applicable taxes, duties, charges, government levies, landing charges and
+transport.
+d. Labour and all costs in connection therewith, including engagement of expatriate staff
+e. Materials, goods and all costs in connection therewith (e.g. carriage, freightage,
+conveyance, delivery, unloading, storing, returning packing, handling, hoisting or
+lowering, taxes and duties, replacing work, goods or materials damaged, lost or
+stolen, insurances, levies and the like).
+f. All applicable taxes, Custom duties, Finance charges, Letter of Credit, Government
+levies, landing charges and transport..
+g. Fitting and fixing materials or goods in position; hoisting to any height.
+h. Landing charge and transport charges of whatever description.
+i. All necessary protection of the works, removing all casings and temporary coverings
+and making good and clearing away upon completion.
+j. Provision and use of scaffolding, plant, equipment and tools.
+k. Waste, bulking, shrinkage and overlaps.
+l. Cutting (Straight, raking or circular) and making good.
+m. Replacing goods damages, broken, lost or stolen.
+n. Establishment charges, overhead (including head office management costs) and
+profit.
+June 2023 - P/8 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.11 Items to be Fully Inclusive (Cont’d)
+1.11.1 The Bill of Quantities have been prepared in such a manner that the description of each item
+(which description shall imply reference to any heading or sub-heading, preamble or other
+clause or item which shall apply), shall be held to include for all that is necessary to fulfil the
+liabilities and obligations arising out of the performance of the Contract, including (but not
+limited to) the following (Cont’d):-
+o. Temporary works and dewatering as required.
+p. The Contractor to provide and maintain sufficient optimal controlled environment
+levels in the buildings (or parts of buildings) in order to provide the suitable
+environment for the storage and installation of the permanent works that are sensitive
+or vulnerable to environmental factors
+q. Any additional labours usually associated with measured and/or re-measured items.
+Submission of measurement sheets in a format as prescribed by the Engineer
+r. Land required for tips and stockpiles including all cost for obtaining any necessary
+licenses and approvals.
+s. Defects Notification Period for executed works as legislated in the Conditions of
+Contract.
+t. Guarantees and warranties, wherever necessary, as required under the Contract.
+u. Provision of samples, testing and mock-ups as instructed by the Client or the
+Engineers
+v. Restriction of working areas, working hours and procedures.
+w. Obtaining all necessary technical transmittals and approvals, as well as Statutory
+Authorities’ No Objection Certificates (NOCs) and permits, where applicable.
+x. All other incidental costs to complete the Works.
+y. All design work specified, if applicable, shall include for providing working
+drawings, shop drawings, schedules, specifications, calculations, and revisions until
+approved etc. and for obtaining the approval of the Engineer.
+1.11.2 The Contractor is to make due allowance within his unit rates for executing the Works in
+accordance with the requirements of the “Master Scope Responsibility Matrix”. Should any
+conflict occur between the Preambles and the “Master Scope Responsibility Matrix” then the
+“Master Scope Responsibility Matrix” shall take precedence.
+June 2023 - P/9 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.12 General Requirements Items & Payments
+1.12.1 Monthly payments for General Requirements shall only be made for those costs which have
+been properly incurred and for which the Contractor has inserted prices against in the Bills of
+Quantities' General Requirements division. Payment for all time related items will only start
+from the date of the Engineer's approval for the particular items in the General Requirements
+bill.
+1.12.2 Any General Requirement items can be suspended or reduced from any Payment and/or
+deleted from Contract, if, in the opinion of the Engineer, the Contractor is not fulfilling his
+obligation.
+Bill Items Generally
+1.12.3 Payment for Bill Items Generally (ie. Working Hours, Work Restrictions, Conditions of
+Contract, Drawings, Form of Tender, Form of Agreement, BOQ, Specification, etc), if priced,
+shall be valued proportionally with the progress of permanent works, unless otherwise stated.
+Bill Items for Performance Security & Insurances
+1.12.4 Payment for the Performance Security and Insurances shall be made only if not covered under
+OCIP and upon approval of the relevant documents by the Employer and submission of copies
+of receipts indicating evidence of payment for the same.
+Bill Items for Construction Plant
+1.12.5 Payment for the establishment of these items will be lump sum which will be made only after
+the completion of all facilities. Breakdown of all lump-sum amounts to be submitted together
+with the Tender Submission.
+1.12.6 Payment for the maintenance of these when provided on site and priced for in the Bills of
+Quantities' General Requirements division shall be valued proportionally with the progress of
+permanent works.
+1.12.7 Payment for the removal of these items will be by lump sum which will be made only after
+the completion of their removal.
+1.12.8 Payment for the following Constructional Plant Items when provided on site and priced for in
+the Bills of Quantities' General Requirements division shall be valued proportionally with the
+progress of permanent works:
+a. Small plant and tools.
+Bill Items for Temporary Works/ Existing Services
+1.12.9 Payment for these items when provided or carried out on site and priced for in the Bills of
+Quantities’ General Requirements division shall be valued proportionally with the progress
+of permanent works:
+June 2023 - P/10 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.12 General Requirements Items & Payments (Cont’d)
+Bill Items for Site Boundary Demarcation Certificate
+1.12.10 Payment for the Site Boundary Demarcation Certificate shall be made upon approval of the
+relevant documents by the Employer and submission of copies of receipts indicating evidence
+of payment for the same.
+Bill Items for Site Survey and Setting Out
+1.12.11 Payment for the Site Survey shall be made upon approval of the relevant documents by the
+Engineer.
+1.12.12 Payment for permanent datum point will be lump sum which will be made after completion
+and approval by the Engineer.
+1.12.13 Payment for third party agency for setting out shall be valued proportionally with the progress
+of the permanent works.
+Bill Items for Contractor’s Working Area, Electrical Power & Lighting and Water
+1.12.14 Payment for these items when provided on site and priced for in the Bills of Quantities’
+General Requirements division shall be valued proportionally with the progress of permanent
+works:
+Bill Items for Surveying Equipment
+1.12.15 Payment for the establishment of these items will be lump sum and it will be made only after
+the delivery of all the equipment specified. Payment for items maintained shall be in monthly
+installments based on the duration of the contract:
+Bill Items for Office Facilities for the Engineer and his Representative
+1.12.16 Payment for the establishment of these items will be lump sum which will be made only after
+the completion of all facilities. Breakdown of all lump-sum amounts to be submitted together
+with the Tender Submission.
+1.12.17 Payment for the maintenance of these when provided on site and priced for in the Bills of
+Quantities' General Requirements division shall be valued proportionally with the progress of
+permanent works.
+1.12.18 Payment for the removal of these items will be by lump sum which will be made only after
+the completion of their removal.
+1.12.19 Payment for the following Office Facilities Item when provided on site and priced for in the
+Bills of Quantities' General Requirements division shall be in monthly installments based on
+the duration of the contract:
+a. Attendance of Staff
+June 2023 - P/11 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.12 General Requirements Items & Payments (Cont’d)
+Bill Items for Project Signboard and Temporary Hoarding
+1.12.20 Payment for the Project Signboard and Temporary Hoarding shall be in monthly installments
+based on the duration of the contract.
+1.12.21 Payment for the removal of these items will be by lump sum which will be made only after
+the completion of their removal.
+Bill Items for Records, Progress Photographs, Protection
+1.12.22 Payment for these items when priced for in the Bills of Quantities' General Requirements
+division shall be valued proportionally with the progress of permanent works.
+Bill Items for Sundry Items
+1.12.23 Payment for the Bill Items for Sundry Items when priced for in the Bills of Quantities' General
+Requirements division shall be valued proportionally with the progress of permanent works.
+Bill Items for Temporary Work for Traffic Management
+1.12.24 The traffic diversions and traffic management items are not measured, but are paid as lump
+sums. The sums are deemed to cover the costs of the required traffic diversions and traffic
+management planned and phased by the Contractor. Period in accordance with contract
+documents
+1.12.25 All materials supplied by the Contractor for temporary works shall remain in the property of
+the Contractor and their removal from site is deemed included in sums and rates
+1.12.26 The Contractor is to allow in his rates for the production of all shop drawings, working
+drawings, operations and maintenance instructions called for in the Specifications, etc., and
+for obtaining Engineer’s approval
+1.12.27 Coordination with the Service Authorities
+1.12.28 The Contractor shall coordinate with the Service Authorities and provide all necessary
+facilities as may be required and as foreseeable by an experienced Contractor. The cost of
+such coordination and facilities are deemed to be included in the respective items in the Bill
+of Quantities’ General Requirements division.
+Attendances on Utility Providers
+1.12.29 The Contractor shall allow in his tender for all personnel, plant, equipment, cranage and any
+other assistance necessary to Local Authorities for the installation of transformers and other
+services.
+June 2023 - P/12 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+Payment for Site Administration / Security
+1.12.30 Payment for these items when priced for in the Bill of Quantities’ General Requirements
+division shall be valued proportionally with the progress of works
+1.13 Fix Only
+The expression “fix only” used in these Bills of Quantities means that the Contractor shall
+provide the following facilities:
+a. Taking delivery, unloading, hoisting, storing, protecting, handling, distribution,
+cutting to required size and placing in position and assembling as required.
+b. Supplying full size templates, giving and marking dimensions and taking
+responsibility for their accuracy.
+c. Fixing as defined in Clause GP7.2 of POM (I)
+d. Giving and marking dimensions and taking responsibility for their accuracy
+e. Getting in, protecting, handling, distribution and placing in position
+f. Assembling as required.
+g. Casing up and protection, including clearing away protection, protection on
+completion of the works, including that of Sub-contractors.
+h. The full cost of replacement of any items which are damaged, broken, lost or stolen
+after the acceptance of the items from the supplier or Employer and until handing
+over the complete works.
+i. Other necessary and usual facilities and documentation
+1.14 Supply Only
+The expression “supply only” used in these Bills of Quantities means that the Contractor is to
+provide for everything as defined in Clause GP4.1 of POM(I) in connection with such items
+except for labour. The Contractor’s rate will include for wastage, cutting, breakage and
+maintenance stock.
+a. Any Subcontractors or Suppliers which the Nominated Sub-Contractor proposes to
+use for the works are subject to the approval of the Engineer and Employer. Any
+Subcontractor or Supplier of the Nominated Sub-Contractor who has not been
+approved by the Engineer and Employer shall not be used in connection with the
+carrying out of the works.
+b. The Nominated Sub-Contractor should ascertain from any of their Sub-contractors
+and Suppliers before the work is put in hand particular of positions in which chases,
+holes, mortices and the like will be required to be formed or left. No claim for the
+extra costs of cutting away work already built due to the Nominated Sub-Contractor's
+failure to ascertain these particulars will be admitted.
+June 2023 - P/13 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+c. The Nominated Sub-Contractor shall allow for any additional costs incurred due to
+their Sub-contractors working different hours from and extended hours to those
+worked by the Nominated Sub-Contractor.
+d. If any item is spitted in to two components of supply only and fix only
+independently, payment for supply will only be made simultaneously with the
+installation, subject to engineers approval
+1.15 Prime Cost Items
+1.15.1 Certain rates within the Bill of Quantities may include Prime Cost Items and the material
+specification and fixing details will be described. The Tenderer shall include all costs related
+carrying out such works.
+1.15.2 Where Prime Cost Items are included in the Bill of Quantities, the Tenderer shall include in
+the bill rates for all costs associated with the purchase of the materials including obtaining
+quotations and samples, delivery to site, unloading, storing, replacing damaged, broken, lost
+or stolen goods, all straight / curved cutting to required size and patterns, wastage, spares as
+per the Specifications, fixing in position, adhesive / sand-cement bedding including grout, all
+sundries such as trims, spacers, sealant, etc. and overheads and profit.
+1.15.3 At the time the Engineer has approved the materials to be used on the Works covered by a
+Prime Cost Item, the procedure of payment to the Contractor for the Interim Payments and
+for the Final Account will be as follows:
+In the event of PC rate amendment/ award only (Lump Sum contracts)
+The quantity for contract sum adjustment shall be the either that of the Bill of Quantities or
+the Contract Drawings, whichever is the lesser quantity, multiplied by the actual selected rate
+for the Main-contractor’s payment purpose. The Prime Cost rate will be replaced with the
+actual delivered to site rate. Appropriate percentage adjustments to the mark-up only of the
+Main-contractor will be made on a directly proportionate basis. Thus the new rate less the
+BOQ rate multiplied by the selected lesser quantity along with adjustment to overhead and
+profit will be the Final Amount paid to the Main-contractor.
+In the event of an approved Variation Order resulting in a quantity amendment when
+comparing Contract Drawings with Shop/Construction Drawings
+The quantity for contract sum adjustment shall be the NET additional or reduced quantity
+when comparing the Shop/Construction Drawings with the Contract Drawings, multiplied by
+the actual selected rate for the Main-contractor’s payment purpose. The Prime Cost rate for
+the NET additional or reduced quantity, will be replaced with the actual delivered to site rate.
+Appropriate percentage adjustments to the mark-up only of the Main-contractor will be made
+on a directly proportionate basis. Thus the new rate less the BOQ rate multiplied by the NET
+quantity along with adjustment to overhead and profit will be the Final Amount for the
+approved Variation Order, paid to the Main-contractor.
+June 2023 - P/14 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.15.4 The PC Rate Analysis Table, as prescribed in the Bills of Quantities, for all such items
+containing Prime Cost rates shall be completed and submitted along with the tender.
+1.15.5 The discount offered by the Contractor will not apply to Prime Cost Items as stated in the
+Contract Documents.
+1.15.6 Should the materials covered by a Prime Cost Item be omitted from the Contract no payment
+against that item shall be made to the Contractor. Also, no payment for loss of profit or
+overheads will be made.
+1.15.7 The Employer shall be entitled to directly purchase and free issue to the Contractor, any
+material listed as Prime Cost Item(s), and in such case the amount of supply cost of such
+Prime Cost Item(s) shall be derived as deductible* in the same mode of rates break-ups as
+mentioned in the Appendix to Preamble – Schedule of Prime Cost Rate Items (Sub-Clause
+1.15.3 & 1.15.4), and the deductible* amount for supply cost of such Prime Cost Item(s) shall
+be recovered proportionately through interim payment certificates as per the percentage of
+certified progress for same Prime Cost Item(s)so as to recover 100% deductible* during
+payment certification of 100% claimed progress for such item(s).
+1.15.8 *Deductible:= (the supply rate calculated in Appendix to Preamble, based on PC rate
+specified in the BOQ) x (Quantity).When metal and timber doors, windows and panels and
+aluminum doors, windows, panels and curtain walls are Prime Cost Items and/or Provisional
+Sums, the Contractor will provide and fix sub-frame for the same in this tender.
+June 2023 - P/15 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.16 Provisional Sums
+NOT APPLICABLE
+June 2023 - P/16 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.16 Attendance on Provisional Sum Items and Employers Directly Appointed Contractors /
+Suppliers
+1.17.1 This items shall include, but are not limited to the following:
+a. Use of Contractors facilities including site offices, mess rooms, sanitary and welfare
+facilities.
+b. Providing space for the Nominated Sub-contractors for their own site facilities (offices,
+stores, etc.), lay down areas, scaffolding, power, water, hoisting, lifting, etc.
+c. Liaison and co-ordination with the Local Authorities, the Engineer, other Contractors
+and Sub-contractors, etc.
+d. Water and power for installation, testing and commissioning. The points of drawing
+power and water will be agreed with the Sub-contractors.
+e. All vertical and horizontal movement of plant, equipment, machinery and materials and
+including craneage for equipment and materials of the Sub-contractors (including
+chillers) and Local Authorities. Any cradles etc for specialized jobs/Special scaffolding
+for roof top works etc shall be included.
+f. Provision, installing, dismantling and removal of 'standing' and task specific scaffolding
+(as required by the sub-contractors)
+g. Use of general construction plant and temporary works.
+h. The clearing away of all rubbish, waste and debris on a regular basis from collection
+points on each floor.
+i. The provision of electrical power for the Sub-contractor’s works, including all general
+and task lighting and 3-phase or heavy supplies which may be required.
+j. The provision of all fuel and water necessary for the testing and commissioning of the
+Sub-contract works (except for testing and commissioning works for MEP Works
+wherein the MEP Contractor shall pay the relevant charges).
+k. The general co-ordination and integration of all Sub-contract works into the general
+programme.
+l. The provision of all temporary access already fixed or placed in position on the site for
+the use of workmen and the delivery of materials.
+m. The design co-ordination and necessary liaison related thereto.
+n. The programming of the Sub-contract Works and the necessary co-ordination to comply
+with the Contractor’s overall programme.
+o. Supplying full size setting out templates and giving and marking dimensions and taking
+responsibility for their accuracy.
+p. Obtaining any necessary security passes, access approvals, identity cards and the like
+for all Sub-contractor’s personnel.
+June 2023 - P/17 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+q. Provide and maintain protection of the Sub-contract Works from the time of hand-over
+by the Sub-contractor and acceptance by the Contractor, until handover to and
+acceptance by the Employer.
+r. Cleaning of the Sub-contract Works from the time of hand-over by the Sub-contractor
+and acceptance by the Contractor, until handover to and acceptance by the Employer.
+s. Provision of temporary signage/logo of the Employer’s entity name for the project on
+the tower crane(s) and assistance (cranage and electricity supply) and co-ordination to
+any Contractors directly appointed by the Employer to install additional signage on the
+building
+t. Protective and decorative painting to primary and secondary support system to MEP
+pipes, etc.
+u. Secure, maintain and provide letters of credit, payment guarantee, etc, to the nominated
+subcontractors including payment of associated fees and charges.
+v. Secure, maintain and provide advance payment guarantees to the Employer in respect
+of any advance payment to the Nominated Sub-contractor including payment of
+associated fees and charges.
+June 2023 - P/18 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.18 General and Specific Builder’s Work
+1.18.1 General Builder’s work shall include, but not limited to the following:
+a. Cutting chases for pipes and the like in walls, floors, partitions and the like, and
+subsequent making good.
+b. Cutting or forming holes for pipes, ducts and the like through walls, floors, partitions,
+roofs and the like, subsequent making good, waterproofing, and providing sleeves
+and/or sub-frames, sealant, fire sealant as required.
+c. Pinning ends of supports for pipes, equipment, appliances, fittings and the like to
+wall, floors, partitions, soffits etc., and making good.
+d. Leaving mortices, sinkings and the like for holding down bolts, brackets, supports
+and the like and grouting in.
+e. Filling around, boring holes through and making good of finishing up to pipes,
+supports, brackets and the like.
+f. Building of the meter pits, access chambers and sump pits and parking drains.
+g. Painting of exposed pipe work, fittings, equipments and the like.
+h. Concrete equipment bases, booster pump, UG water tank neck support and access
+hatch, pipe supports, plinths, suspended slabs, steel support beams, concrete
+encasement to drainage pipes and fittings below slab on grade, together with all
+necessary waterproofing, sound attenuation paint finish and the like as per
+specification.
+i. Fix only and installation of inserts and cast-in anchors materials required for the
+works, provided by the Nominated / Directly Appointed Sub / Contractors.
+1.18.2 Specific Builders work in connection will include ducts, sleeves, supports, bases, pads and
+plinths for plant and equipment and the like items. Only vibrator isolators and metallic frames
+for inertia bases are to be supplied by the M & E Sub-contractor.
+1.18.3 Specific Builders work for air-conditioning installation will also include frames and openings
+in doors, walls or partitions for installation of grills, louvers , etc. and similar items.
+June 2023 - P/19 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.18 General and Specific Builder’s Work
+1.18.4 Specific Builders work for electrical, fire alarm and fire detection installation will also include
+for trenching (for cables) and related items.
+1.18.5 Specific Builders work for drainage, plumbing and fire fighting installation will also include
+for trenching, excavations, backfilling, manholes, septic tank, soak-aways, beds, surrounds,
+and the like items.
+1.18.6 Specific Builders work for conveyance system, window cleaning equipment and refuse chute
+systems will also include for steelwork supports, guide rails and the like items. Lifting hooks
+and/or lifting beams, support hooks, shaft separation beams, post filling behind door joints
+with required capacity of elevator sub-contractor .Supports to carry all structural reactions,
+impact and up elevator loads imposed by the elevator equipment.
+1.18.7 Sealing of service shafts after installation of services with concrete or as specified. Providing
+shaft rungs, access platform for maintenance & shaft doors etc.
+1.18.8 All civil works related to manholes, sumps, channels, concrete tanks, etc., including benching,
+GRP (or other specified) lining, etc including manholes covers and frames and channel
+gratings and frames.
+1.18.9 All civil works related with floating floors.
+1.18.10 All civil works associated with Power Substation including trenches and transformer bases
+and all incoming / outgoing ducts and cable manholes, including metal covers and frames,
+chequered plates and frames, and channel gratings and frames.
+1.18.11 Secondary steelwork required for support of services. Maintenance access/crossing across the
+MEP services.
+1.18.12 All necessary excavation, bedding, backfilling, etc. required by Local Authorities.
+1.18.13 Protection to work in progress and completed including that of Sub-contractors’ (nominated
+and other).
+1.18.14 Master key strategy including electronic types provisions
+1.18.15 Supply & installation of all Sub frames for wooden doors/windows.
+1.18.16 Building of timber frames. Panels, access panels in walls, ceiling and doors, including
+ironmongery, to give access to pipes, ducts, equipments and like including required
+coordination with relevant /trades, ID.
+June 2023 - P/20 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 1 - GENERALLY (Cont’d)
+1.19 Overhead and Profit
+1.19.1 The amount set against any item to cover overhead and profit shall include for all costs in
+connection with placing of orders, letters of credit, bank charges, interest charges and
+insurance required in connection with the respective Provisional Sum item.
+1.20 Dayworks
+1.20.1 The cost of any work carried out under the item for Dayworks will be assessed at the rates
+given in the Dayworks Schedules.
+1.20.2 No work will be carried out on a daywork basis unless before starting the work the Contractor
+has obtained the specific written approval of the Engineer.
+1.20.3 In absence of any specific instruction from the Engineer to carry out the works under
+Dayworks, the applicable labor rates considered in the BOQ shall be utilize in evaluating the
+variation.
+1.21 Adjustment Item
+1.21 The adjustment item shown on the General Summary page, if any, shall apply to all Bills
+(excluding Provisional Sums and value of PC rates) unless clearly indicated otherwise. In the
+event that a Contractor is awarded on the basis of this tender, the Adjustment Item, calculated
+as a percentage of the total tender sum or the total for Bills indicated, shall be applied to all
+rates and items as entered in the Bills of Quantities (including the addendums) the Contract
+shall be signed based on the inclusion of the adjusted rates and items.
+June 2023 - P/21 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 21 – FIRE SUPPRESSION
+21.1 Generally
+21.1.1 Work (unless associated with more than one installation) shall be Classified as follows and given
+under an appropriate heading:-
+a. Air Conditioning and Ventilation installation
+b. Fire Protection Services
+c. Domestic Cold and Hot Water System
+d. Sanitary Drainage Work
+e. Liquefied Petroleum Gas (LPG)
+f. Building Management System
+g. Medical Gas
+h. Any other items not listed, but necessary for the completion of the project.
+21.1.2 The rates for all items, equipment, systems shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+21.1.3 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+21.1.4 The rates for all items, equipment, systems shown in this BOQ shall include: Supply, proper storage
+before installation and protection before, during and after installation of the items, equipment and
+systems listed including their accessories and specialties.
+21.2 Sundries
+21.2.1 Rates for the documents shall include for providing as built drawings and shop
+drawings, operating instructions and maintenance manuals within the time period
+as specified.
+21.2.2 Rate for the incidental works shall deemed to be included for cleaning and
+sterilizing.
+21.3 Pipework and Gutterwork
+21.3.1 Fittings to pipes irrespective of the diameter shall be understood to be included.
+21.3.2 Pipe supports and fixings shall be deemed included. Valves or the like shall be enumerated. Sleeves
+cover plates or the like shall be deemed included.
+June 2023 - P/22 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 21 – FIRE SUPPRESSION (Cont’d)
+21.4 Equipment
+21.4.1 Tanks, fans, pumps, generators, hoods, air-handling units, smoke extractor, fan cool unit or the like
+shall be enumerated.
+21.4.2 Valves, strainers unions, pressure gauges thermometers to equipment shall be deemed included.
+21.4.3 Taps, mixers shall be deemed included with the sanitary fittings.
+21.4.4 Connections to water supply and waste, including necessary waste outlets, traps flexible
+connections etc. shall be deemed included with the fixing rate of sanitary fixtures.
+June 2023 - P/23 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 22 – PLUMBING
+22.1 Generally
+22.1.1 Work (unless associated with more than one installation) shall be Classified as follows and given
+under an appropriate heading:-
+a. Air Conditioning and Ventilation installation
+b. Fire Protection Services
+c. Domestic Cold and Hot Water System
+d. Sanitary Drainage Work
+e. Liquefied Petroleum Gas (LPG)
+f. Building Management System
+g. Medical Gas
+h. Any other items not listed, but necessary for the completion of the project.
+22.1.2 The rates for all items, equipment, systems shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+22.1.3 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+22.1.4 The rates for all items, equipment, systems shown in this BOQ shall include: Supply, proper storage
+before installation and protection before, during and after installation of the items, equipment and
+systems listed including their accessories and specialties.
+22.2 Sundries
+22.2.1 Rates for the documents shall include for providing as built drawings and shop
+drawings, operating instructions and maintenance manuals within the time period
+as specified.
+22.2.2 Rate for the incidental works shall deemed to be included for cleaning and
+sterilizing.
+22.3 Pipework and Gutterwork
+22.3.1 Fittings to pipes irrespective of the diameter shall be understood to be included.
+22.3.2 Pipe supports and fixings shall be deemed included. Valves or the like shall be enumerated. Sleeves
+cover plates or the like shall be deemed included.
+June 2023 - P/24 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 22 – PLUMBING (Cont’d)
+22.4 Equipment
+22.4.1 Tanks, fans, pumps, generators, hoods, air-handling units, smoke extractor, fan cool unit or the like
+shall be enumerated.
+22.4.2 Valves, strainers unions, pressure gauges thermometers to equipment shall be deemed included.
+22.4.3 Taps, mixers shall be deemed included with the sanitary fittings.
+22.4.4 Connections to water supply and waste, including necessary waste outlets, traps flexible
+connections etc. shall be deemed included with the fixing rate of sanitary fixtures.
+22.5 Connections to Supply Mains
+22.5.1 Connections to supply mains shall be measured as an item.
+22.6 Sanitary Fittings
+22.6.1 Sanitary fittings shall be enumerated. Taps, mixers waste outlets, traps and the like
+shall be deemed included.
+22.7 Plumbing Work
+22.7.1 Rates for Hot and Cold water pipework shall include for insulating including cuttings and waste,
+jointing laps and for working around and over ancillaries, fittings, flange and other obstructions.
+22.7.2 Rates for all pipework shall include for assembling and jointing, pipe supports,
+pipe sleeves and cover plates and the like.
+22.7.3 Rates for pipework shall include for all fittings, brackets, hangers and other necessary supports.
+22.8 Underground Drainage
+22.8.1 The rates for trenches for services pipes, drainage pipes, ducts, cables, etc. shall include for disposal
+and for bedding and backfilling as specified for each service.
+22.8.2 The rate for trenches shall include for backfilling to trenches with approved excavated material.
+22.8.3 Rates for drain pipes generally are to include for all short lengths, wooden plugs and retaining and
+alignment pegs required in laying and for the extra involved over normal trench excavating in hand
+packing and tamping selected fine material around the lower half of the pipes to buttress them
+against the side of the trench. Rates are to include for leaving all pipes clean and clear.
+June 2023 - P/25 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 22 – PLUMBING (Cont’d)
+22.8 Underground Drainage (Cont’d)
+22.8.4 Pipes are measured net as laid and are to include for all cuttings, etc. for laying in trenches of any
+depth, and building in to sides of inspection chambers.
+22.8.5 Rates for drain fittings on all types of drain pipes are to include for extra joints of all types and
+cutting and waste on all pipes.
+22.8.6 Rates for drain accessories shall include for concrete surrounds and any additional excavation and
+disposal.
+22.9 Drainage
+22.9.1 Drain accessories (for example gullies, traps) shall be enumerated; supports,
+concrete surrounds and additional excavation shall be deemed included.
+22.9.2 Fittings to drainage pipes including clean outs shall be deemed included with the
+drainage pipes.
+22.10 Connection
+22.10.1 Connections to existing pipes or sewers shall be enumerated.
+22.11 Rates for Drainage
+22.11.1 The rates for pipe trenches shall include for excavating as required for pipe alone or for pipe and
+bed under, for backfilling with selected excavated material carefully packed around pipes and
+clearing away any surplus.
+22.11.2 Rates for manholes, soakaways, septic tanks and the like shall include for excavation, backfill and
+removing surplus excavated material from site, for reinforcing concrete and waterproofing as
+required and for connections to the drain pipe.
+22.12 Beds, Haunching and Surroundings
+22.12.1 Beds, haunching and surroundings as specified shall be deemed included with the respective item
+length.
+June 2023 - P/26 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 23 – HEATING, VENTILATING AND AIR CONDITIONING (HVAC)
+23.1 Generally
+23.1.1 Work (unless associated with more than one installation) shall be Classified as follows and given
+under an appropriate heading:-
+a. Air Conditioning and Ventilation installation
+b. Fire Protection Services
+c. Domestic Cold and Hot Water System
+d. Sanitary Drainage Work
+e. Liquefied Petroleum Gas (LPG)
+f. Building Management System
+g. Medical Gas
+h. Any other items not listed, but necessary for the completion of the project.
+23.1.2 The rates for all items, equipment, systems shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+23.1.3 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+23.1.4 The rates for all items, equipment, systems shown in this BOQ shall include: Supply, proper storage
+before installation and protection before, during and after installation of the items, equipment and
+systems listed including their accessories and specialties.
+23.2 Sundries
+23.2.1 Rates for the documents shall include for providing as built drawings and shop
+drawings, operating instructions and maintenance manuals within the time period
+as specified.
+23.2.2 Rate for the incidental works shall deemed to be included for cleaning and
+sterilizing.
+23.3 Pipework and Gutterwork
+23.3.1 Fittings to pipes irrespective of the diameter shall be understood to be included.
+23.3.2 Pipe supports and fixings shall be deemed included. Valves or the like shall be enumerated. Sleeves
+cover plates or the like shall be deemed included.
+June 2023 - P/27 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 23 – HEATING, VENTILATING AND AIR CONDITIONING (HVAC) (Cont’d)
+23.4 Ductwork
+23.4.1 Ductwork in general shall be measured by kilogram.
+23.4.2 Circular flexible ductwork shall be enumerated, stating the diameter.
+23.4.3 Diffusers and grilles shall be enumerated stating the size.
+23.4.4 Fittings including access openings, brackets hangers, plenum boxes and other supports to ductwork
+shall be understood to be included.
+23.5 Equipment
+23.5.1 Tanks, fans, pumps, generators, hoods, air-handling units, smoke extractor, fan cool unit or the like
+shall be enumerated.
+23.5.2 Valves, strainers unions, pressure gauges thermometers to equipment shall be deemed included.
+23.5.3 Taps, mixers shall be deemed included with the sanitary fittings.
+23.5.4 Connections to water supply and waste, including necessary waste outlets, traps flexible
+connections etc. shall be deemed included with the fixing rate of sanitary fixtures.
+23.6 Insulation including Linings and Protective Coverings
+23.6.1 Insulation to rectangular duct work shall be measured by Area, calculated as the length taken along
+the centre line over all fittings times the net girth of nominal dimensions. Additional insulation to
+flanges or the like shall be deemed included.
+23.6.2 An item shall be given for insulation on equipment.
+23.6.3 Insulation boxes around accessories shall be deemed included.
+23.6.4 Rates for insulation are to include for cutting and waste, jointing laps and for working around and
+over ancillaries, fittings, flanges, and other obstructions
+June 2023 - P/28 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 25 – INTEGRATED AUTOMATION
+25.1 Automatic Controls
+25.1.1 The rates for all items, equipment, systems shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+25.1.2 Sensing or activating devices (for example, thermostats, humidstats, and motorised valves), control
+panels, air compressors and receivers or the like shall be deemed included in the respective items.
+25.1.3 Wiring, pneumatic tubing isolators, starters, relays or the like associated with automatic controls
+shall be deemed included.
+June 2023 - P/29 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 26 – ELECTRICAL
+26.1 Generally
+26.1.1 Work together with its trunking, ducting and cable trays (unless associated with more than one
+installation) shall be classified as follows and given under an appropriate heading :
+a. Main and sub-mains installation
+b. Isolators
+c. Low voltage distribution
+d. Power distribution.
+e. Lighting installation.
+f. Earthing and lightning protection system.
+g. Any other items not listed, but necessary for the completion of the project.
+26.1.2 Installations may be enumerated (for example, Earthing System), which shall include for all work
+required for a complete installation.
+26.1.3 The references herein to ‘conduit’ shall be deemed to include tape, trunking, cable trays, ducting
+or the like.
+26.2 Main Circuits
+26.2.1 Cable including terminations to distribution boards and the like shall be understood
+to be included in the rate.
+26.2.2 Any kind of ‘conduit’ as defined above shall be understood to be included with
+cable/wire.
+26.3 Sub-Main Circuits
+26.3.1 Cables and conduit to individual sub-main circuits shall be deemed included
+included in the rate.
+26.4 Sundries
+26.4.1 Sundries shall be measured in accordance with clause R9.1 of POMI.
+26.5 Work incidental to Electrical Installations
+26.5.1 Work incidental to Electrical installations shall be measured in accordance with clause R10.1 of
+POMI.
+June 2023 - P/30 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 26 – ELECTRICAL (Cont’d)
+26.6 Rates for Electrical Work
+26.6.1 Rates for all conduits shall include for all fittings, draw wires and supports.
+26.6.2 Rates for cable trays shall include for all fittings and supports.
+26.6.3 The rates for all items, equipment, system shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+26.6.4 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+26.6.5 The rates for all items, equipment, systems shown in this BOQ shall include: Supply, proper storage
+before installation and protection before, during and after installation of the items, equipment and
+systems listed including their accessories and specialties.
+26.7 Excavating Trenches for Cables
+26.7.1 Excavating trenches for cables shall be deemed to include in respective item length.
+26.7.2 Disposal, backfilling, compacting and grading bottoms and supporting sides of excavation, etc,
+shall be deemed to include, in respective item length.
+June 2023 - P/31 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 27 – COMMUNICATIONS
+27.1 Generally
+27.1.1 Work together with its trunking, ducting and cable trays (unless associated with more than one
+installation) shall be classified as follows and given under an appropriate heading :
+a. Telephone, CCTV and Security system.
+b. SMATV
+c. Audio - Video
+d. Any other items not listed, but necessary for the completion of the project.
+27.1.2 Installations may be enumerated (for example, Earthing System), which shall include for all work
+required for a complete installation.
+27.1.3 The references herein to ‘conduit’ shall be deemed to include tape, trunking, cable trays, ducting
+or the like.
+27.2 Sundries
+27.2.1 Sundries shall be measured in accordance with clause R9.1 of POMI.
+27.3 Work incidental to Electrical Installations
+27.3.1 Work incidental to Electrical installations shall be measured in accordance with
+clause R10.1 of POMI.
+27.4 Rates for Electrical Work
+27.4.1 Rates for all conduits shall include for all fittings, draw wires and supports.
+27.4.2 Rates for cable trays shall include for all fittings and supports.
+27.4.3 The rates for all items, equipment, system shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories, spares or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+June 2023 - P/32 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 27 – COMMUNICATIONS (Cont’d)
+27.4 Rates for Electrical Work (Cont’d)
+27.4.4 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+27.4.5 The rates for all items, equipment, systems shown in this BOQ shall include: Design where
+applicable, supply, proper storage before installation and protection before, during and after
+installation of the items, equipment and systems listed including their accessories and specialties.
+27.5 Excavating Trenches for Cables
+27.5.1 Excavating trenches for cables shall be deemed to include in respective item length.
+27.5.2 Disposal, backfilling, compacting and grading bottoms and supporting sides of excavation, etc,
+shall be deemed to include, in respective item length.
+June 2023 - P/33 - Rev 00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA,
+IBIZA CLUSTER, (TOTAL NOS 823), DUBAI, UAE
+PREAMBLES
+DIVISION 28 – ELECTRONIC SAFETY & SECURITY
+28.1 Generally
+28.1.1 Work together with its trunking, ducting and cable trays (unless associated with more than one
+installation) shall be classified as follows and given under an appropriate heading :
+a. Fire alarm system.
+b. CCTV and Security system.
+c. Any other items not listed, but necessary for the completion of the project.
+28.1.2 Installations may be enumerated (for example, Earthing System), which shall include for all work
+required for a complete installation.
+28.1.3 The references herein to ‘conduit’ shall be deemed to include tape, trunking, cable trays, ducting
+or the like.
+28.2 Sundries
+28.2.1 Sundries shall be measured in accordance with clause R9.1 of POMI.
+28.3 Work incidental to Electrical Installations
+28.3.1 Work incidental to Electrical installations shall be measured in accordance with
+clause R10.1 of POMI.
+28.4 Rates for Electrical Work
+28.4.1 Rates for all conduits shall include for all fittings, draw wires and supports.
+28.4.2 Rates for cable trays shall include for all fittings and supports.
+28.4.3 The rates for all items, equipment, system shown in this BOQ shall include: Design where
+applicable, supply of all items, equipment and systems listed including any accessories or
+specialties required for proper installation as shown on the drawings, specifications and in
+accordance with the manufacturer’s recommendation. Start up, testing and commissioning of all
+items, equipment and systems shall also be included.
+28.4.4 Startup, testing and commissioning of all items, equipment and system shall be priced as an item.
+28.4.5 The rates for all items, equipment, systems shown in this BOQ shall include: Supply, proper storage
+before installation and protection before, during and after installation of the items, equipment and
+systems listed including their accessories and specialties.
+June 2023 - P/34 - Rev 00MEP WORKS
+BILL NO. 1
+PRELIMINARIES AND GENERAL REQUIREMENTSDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS
+General Notes on Preliminaries
+These Preliminaries are applicable to the whole of the
+Works and associated works. Each clause or sub clause
+must be individually priced. The Tenderer shall not
+enter any lump sums covering more than one or all
+items, clauses or sub-clauses. Where any item, clause or
+subclause of the Preliminaries has not been priced, it
+will be deemed that the value of such item, clause or
+sub-clause is included in the rates for measured item
+elsewhere in the Bill of Quantities.
+All items in this Bill shall be read with the project
+drawings and specifications as maybe appropriate and
+priced accordingly. The Contractor to list and pricefor
+all costs associated with compliance with the
+Conditions of Contract Part I and Part II and not
+covered elsewhere. The Contractor shall describe and
+price any obligations contained in the Specification,
+Preambles, Drawing and any other tender documents
+for which allowance lias not been made elsewhere.
+The Contractor to list and price forall costs associated
+with compliancewith theConditions ofContractPartI
+and Part II and not covered elsewhere. The use of the
+site is restricted to theimplementation of the Works as
+specified. Refer to Clause 42.1 of Conditions of
+Contract Provide for limitations to working space as
+specified & Refer to Clause 45.1 of Conditions of
+Contract restruction on working hrs. Provide for
+execution or completion of work in specific order,
+sections or phases as specified. The Contractor shall
+allow for complance with all Local Authority and/or
+Municipal requirements
+Carried to Collection A E D
+June 2023 B1/1 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+The Contractor shall allow for all necessary
+constructional plant including:
+Construction Plant, tools & machinery
+Provide sufficient and necessary Cranes, Lifting
+equipment and small plant, power tools and tools
+A Z1050.30.015400 Establishment 1 Item
+B Z1050.30.015400 Maintenance 1 Item
+C Z1050.30.015400 Removal and making good site 1 Item
+Scaffolding
+Provide sufficient and necessary scaffolding
+D Z1050.30.015423 Establishment 1 Item
+E Z1050.30.015423 Maintenance 1 Item
+F Z1050.30.015423 Removal and making good site 1 Item
+Maintenance of existing services on, under or over
+the site
+G Z1050.10.015100 Provide for maintenance of existing services as
+specified 1 Item
+Performance Security
+H Z7070.PKG.MW.000000 PerformanceSecurityinaccordancewithConditions of
+Contract,Clause 10 1 Item
+Advance Payment Guarantee
+J Z7070.PKG.MW.000000 Advance Payment Security as may be required by the
+Employer 1 Item
+Carried to Collection A E D
+June 2023 B1/2 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+Insurances
+A Z7070.IN.PKG.MW.006216 Contractor's All Risk Insurance 1 Item
+B Z7070.IN.PKG.MW.006216 Third Party Liability insurance 1 Item
+C Z7070.IN.PKG.MW.006216 Workmen Compensation insurance 1 Item
+D Z7070.IN.PKG.MW.006216 Professional Indemnity insurance (if nccessary) 1 Item
+E Z7070.IN.PKG.MW.006216 Contractor's Equipment and machinery insurance 1 Item
+Accommodation and Buildings
+Provide accommodation and buildings, including
+officcs.compounds, stores, mess rooms, laboratories
+and the like for the use of Contractor's staff and
+personnel
+F Z1050.20.015200 Establishment 1 Item NOT APPLICABLE
+G Z1050.20.015200 Maintenance 1 Item NOT APPLICABLE
+H Z1050.20.015200 Removal and making good site 1 Item NOT APPLICABLE
+Site fencing, Hoardings & Sign Boards, etc
+Provide and maintain site fencing, hoardings, screens,
+roofs,guardrails, signboards, etc enclosing the site
+during the construction period and as per the drawings
+and specifications.
+J Z1050.20.015200 Establishment 1 Item NOT APPLICABLE
+K Z1050.20.015200 Maintenance 1 Item NOT APPLICABLE
+L Z1050.20.015200 Removal and making good site 1 Item NOT APPLICABLE
+Carried to Collection A E D
+June 2023 B1/3 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+CONTRACTOR'S ADMINISTRATIVE
+ARRANGEMENTS
+Site Administration
+A Z1020.10.013100 Provide sufficient staff and equipment to perform the
+administrative duties in executing the Contract 1 Item
+Site Supervision
+B Z1020.10.013100 Full time supervision by the Contractor 1 Item NOT APPLICABLE
+Security
+C Z1070.017000 ProtecttheSiteandworksfromunauthorizedentryand
+fireand controlthelabourforceto prevent nuisanceor
+trespass onto adjacent property
+1 Item
+Safety, Health and Welfare
+D Z1070.017000 Compliance with all Acts, Orders, Laws and
+regulations concerning the safety, health or welfare of
+work people.
+1 Item
+Transport of Workpeople
+E Z1070.017000 The Contractor shall make all necessary arrangements
+for the transport of his own, and his sub-contractor's
+employees for the duration of the Works.
+1 Item
+Temporary roads, Hardstandings and Crossing
+Provide and maintain temporary roads, hardstandings,
+crossings.etc as may be required during the construction
+period and as per the drawings and specifications.
+F Z1050.35.015513 Establishment 1 Item NOT APPLICABLE
+G Z1050.35.015513 Maintenance 1 Item NOT APPLICABLE
+H Z1050.35.015513 Removal and making good site 1 Item NOT APPLICABLE
+Carried to Collection A E D
+June 2023 B1/4 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+Traffic Diversion ReguIations
+A Z1050.35.015513 Provide all temporary works, maintain public and
+privateroads,trafficcontrolsignals,signs,markingand
+lighting required throughout the site. Co-ordination
+with service authorities and execution of the works
+necessary for services cut-off or diversion.
+1 Item NOT APPLICABLE
+Protecting and drying of work
+B Z1070.017000 The contractor shall protect the work from inclement
+weather, theft, falling of objects from height and shall
+provide drying of works during construction, also to
+mainatain level of humidity complying to local
+authorities.
+1 Item
+Water for the works
+SupplycleanwaterfortheWorksandfortheuseofhis
+staff and pay al! fees and costs for connection and
+consumption.
+C Z1050.10.015100 Establishment 1 Item NOT APPLICABLE
+D Z1050.10.015100 Maintenance 1 Item NOT APPLICABLE
+E Z1050.10.015100 Removal and making good site 1 Item NOT APPLICABLE
+Lighting and power for the works
+Supply lighting and power for the works and pay all
+fees for connection and consumption.
+F Z1050.10.015100 Establishment 1 Item NOT APPLICABLE
+G Z1050.10.015100 Maintenance 1 Item NOT APPLICABLE
+H Z1050.10.015100 Removal and making good site 1 Item NOT APPLICABLE
+Carried to Collection A E D
+June 2023 B1/5 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+Setting Out
+A Z1070.017000 Setting out of the Works 1 Item
+Progress Report
+B Z1020.10.013100 Preconstruction, progress and final completion
+constructionphotographsasspecified Provideprogress
+reports as specified Provide construction progress
+documentation as specified
+1 Item
+As built drawings
+C Z1020.10.013100 The Contractor shall provide "ASBUILT" drawings as
+specified,
+As built survey from third party to be provided as per
+authorities requirments 1 Item
+Operation and maintenance manuals
+D Z1020.10.013100 Operation and maintenance manuals as specified
+1 Item
+Warranties
+E Z1020.10.013100 Provision of Warranties as specified 1 Item
+EMPLOYER'S AND ENGINEER'S FACILITIES
+Provide the following facilities for the Employer's ot
+the Employer's representatives and Engineer
+Accommodation
+Establish and maintain accommodation for the
+exclusive use of the Engineer and his Representatives
+as specified in the drawings and specifications.
+F Z1050.20.015200 Establishment 1 Item NOT APPLICABLE
+G Z1050.20.015200 Maintenance 1 Item NOT APPLICABLE
+H Z1050.20.015200 Removal and making good site 1 Item NOT APPLICABLE
+Carried to Collection A E D
+June 2023 B1/6 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+Attendance of Staff
+A Z1050.20.015200 Provide office attendant / tea boy/ cleanerfor the sole
+use of the engineer / his representative as specified.
+1 Item
+Computers, Printers, etc
+Provide computers, printers, scanners, cameras,
+software, licenscs.scrvers, high speed broadband
+internet,wi-fiallasspecified:Allsoftwareshallbethe
+latest version, with training and maintenance provided
+for the duration of the Project. The software shall be
+licensed in the name of the Employer and shall be
+handed over to the Employer upon completion of the
+Project together with a complete backup of project data.
+B Z1050.20.015200 Establishment 1 Item
+C Z1050.20.015200 Maintenance 1 Item
+D Z1050.20.015200 Removal of hardware and making good site 1 Item
+Carports
+Provide covered car ports as specified
+E Z1050.35.015519 Establishment 1 Item NOT APPLICABLE
+F Z1050.35.015519 Maintenance 1 Item NOT APPLICABLE
+G Z1050.35.015519 Removal and making good site 1 Item NOT APPLICABLE
+SUNDRY ITEMS
+Provide the following sundry items
+Testing of materials
+H Z1040.014000 The Contractor shall allow for all tests required to be
+carried out including providing all necessary materials
+andsamples,dedicateddriverandcartobeincludedfor
+the sole use of engineer/client to transfer documents
+to/from various dept.
+1 Item
+Carried to Collection A E D
+June 2023 B1/7 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+Site Procedures Manual (Volume 5)
+A Z1040.014000 TheContractoristoallowinhistenderforcarryingout
+all proceduresforprojectadministrationincompliance
+with the Damac Site Procedures Manual.
+1 Item
+B Z1040.014000 Applying quality control procedures
+1 Item
+C Z1020.10.013100 The contractor shall assist the Employer with his/her
+bestendeavourstoobtaintheBuildingPermitincluding
+but not limited by submitting all necessary documents
+and applications to authority body (any deposit in
+relation to this shall be paid or repaid by Employer).
+1 Item
+Green Building Regulations
+D Z1020.10.013100 The Contractor shall allow for all necessary
+Administrative arrangements fo Green Building
+regulations 1 Item
+E Z7050.PKG.MW.000000 The Contractor shall include CCTV camera's provision
+during construction as per Police Requirments and
+Regulations 1 Item
+F Z7050.PKG.MW.000000 The Contractor should make sure during the coarse of
+construction to mainitain site sanitation and cleaning,
+furtherpriorto handoveradeep cleaningtobedoneto
+the satisfaction of Engineer and Client.
+1 Item
+Carried to Collection A E D
+June 2023 B1/8 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+BILL NO. 1 - PRELIMINARIES AND GENERAL
+REQUIREMENTS (CONT'D)
+ADDITIONAL ITEMS
+The tenderer is to list here below any additional items,
+shown on the drawings mentioned in the specification
+or required for the satisfactory completion of this
+section but not mentioned herein, any items not listed
+below shall be deemed to be included.
+Carried to Collection A E D
+June 2023 B1/9 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO. 1 PRELIMINARIES AND GENERAL REQUIREMENTS
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+COLLECTION
+From Page B 1/1
+From Page B 1/2
+From Page B 1/3
+From Page B 1/4
+From Page B 1/5
+From Page B 1/6
+From Page B 1/7
+From Page B 1/8
+From Page B 1/9
+BILL NO. 1 / PRELIMINARIES AND GENERAL REQUIREMENTS
+AED
+CARRIED TO SUMMARY
+June 2023 B1/10 Rev.00BILL NO. 2
+TOWN HOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATIONDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION
+HVAC WORKS
+DX Split unit
+Supply of DX split unit with inverter complete with
+indoor unit and outdoor unit including thermostats as
+required , also including hangers, vibration,
+canvas,vibration isolator and associated valves all
+necessary fittings and accessories including vibration
+isolating mounting all in accordance with the
+specifications and drawings.
+A D3030.70.238000 Ref. FCU-GF-01 1 No
+B D3030.70.238000 Ref. FCU-GF-02 1 No
+C D3030.70.238000 Ref. FCU-FF-01 1 No
+D D3030.70.238000 Ref. FCU-FF-02 1 No
+E D3030.70.238000 Ref. FCU-SF-01 1 No
+Installation of DX split unit with inverter complete with
+indoor unit and outdoor unit including thermostats as
+required , also including hangers, vibration,
+canvas,vibration isolator and associated valves all
+necessary fittings and accessories including vibration
+isolating mounting all in accordance with the
+specifications and drawings.
+F D3030.70.238000 Ref. FCU-GF-01 1 No
+G D3030.70.238000 Ref. FCU-GF-02 1 No
+H D3030.70.238000 Ref. FCU-FF-01 1 No
+J D3030.70.238000 Ref. FCU-FF-02 1 No
+K D3030.70.238000 Ref. FCU-SF-01 1 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/1 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC WORKS (Cont'd)
+Fans
+Supply of inline ducted centrifugal fans with sound
+absorbers, control panel and controls , anti-vibration
+steel base electrical connections, gasket with 3mm thk
+neoprene , all in accordance with the specifications and
+drawings.
+A D3030.70.238000 Ref. KEF-01 1 No
+B D3030.70.238000 Ref. EF-01 5 No
+C D3030.70.238000 Ref. EF-02 1 No
+Installation of inline ducted centrifugal fans with sound
+absorbers, control panel and controls , anti-vibration
+steel base electrical connections, gasket with 3mm thk
+neoprene , all in accordance with the specifications and
+drawings.
+D D3030.70.238000 Ref. KEF-01 1 No
+E D3030.70.238000 Ref. EF-01 5 No
+F D3030.70.238000 Ref. EF-02 1 No
+Carried to Collection A E D
+June 2023 B2/SEC-Q/2 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Refrigerant Piping
+Supply and installation of copper pipes for refrigerant
+piping, standard weight including all fittings, brackets,
+flanges, tees, expansion devices, hangers and
+accessories; all in accordance with the specification and
+drawings.
+A D3050.233000 Refrigerant pipes 150 m
+Duct Works
+Supply of pre-insulated air ducts, including seams,
+joints, hangers, supports, splitter, turning vanes, elbows
+and transformation complete with all necessary
+fittings, supports and accessories, all in accordance
+with the specifications and drawings.
+B D3060.233000 Supply and return air ducts 50 m2
+C D3060.233000 Fresh air ducts 3 m2
+D D3060.233000 Exhaust ducts 13 m2
+Installation of pre-insulated air ducts, including seams,
+joints, hangers, supports, splitter, turning vanes, elbows
+and transformation complete with all necessary
+fittings, supports and accessories, all in accordance
+with the specifications and drawings.
+E D3060.233000 Supply and return air ducts 50 m2
+F D3060.233000 Fresh air ducts 3 m2
+G D3060.233000 Exhaust ducts 13 m2
+Carried to Collection AED
+June 2023 B2/SEC-Q/3 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Duct Works (Cont'd)
+Supply and installation of supply, return and ventilation
+galvanized sheet metal air ducts, including seams,
+insulation, joints, hangers, supports, splitter, turning
+vanes, volume dampers (Measured seperately), elbows
+and transformation complete with duct sealants and
+flexible connections (duct sealant and flexible
+connections to be fire rated where needed) and all
+necessary fittings, supporst and accessories, all in
+accordance with the specifications and drawings.
+A D3060.233000 Exhaust ducts 13 m2
+Carried to Collection AED
+June 2023 B2/SEC-Q/4 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Diffusers, Registers, and Grilles
+Supply and installation of extruded aluminum slot
+diffusers, squares diffusers, registers, grilles and linear
+grilles, complete with opposed blade volume dampers,
+wooden frames, fixings, with painting and all necessary
+accessories, all in accordance with the specifications
+and drawings.
+Supply Linear Bar Grille (Ref.SG)
+A D3060.10.233100 Ref.SG-1, 450 x 150mm 1 No
+B D3060.10.233100 Ref.SG-2, 500 x 200mm 1 No
+C D3060.10.233100 Ref.SG-4, 600 x 150mm 1 No
+D D3060.10.233100 Ref.SG-5, 500 x 200mm 1 No
+E D3060.10.233100 Ref.SG-6, 600 x 200mm 2 No
+F D3060.10.233100 1300 x 200mm 1 No
+Return Linear Bar Grille (Ref.RG)
+G D3060.10.233100 Ref.RG-1, 450 x 150mm 1 No
+H D3060.10.233100 Ref.RG-2, 500 x 200mm 1 No
+J D3060.10.233100 Ref.RG-4, 600 x 150mm 1 No
+K D3060.10.233100 Ref.RG-5, 500 x 200mm 1 No
+L D3060.10.233100 Ref.RG-6, 600 x 200mm 2 No
+M D3060.10.233100 1300 x 200mm 1 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/5 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Diffusers, Registers, and Grilles (Cont'd)
+Supply Ceiling Diffusers (Ref.SD)
+A D3060.10.233100 Ref.SD1, 150 x 150mm 4 No
+B D3060.10.233100 Ref.SD2, 225 x 225mm 2 No
+Return Ceiling Diffusers (Ref.RD)
+C D3060.10.233100 Ref.RD1, 150 x 150mm 2 No
+D D3060.10.233100 Ref.RD2, 225 x 225mm 2 No
+Extract Air (Ref.ED)
+E D3060.10.233100 Ref.ED1, 150 x 150mm 1 No
+F D3060.10.233100 Ref.ED2, 150mm dia 6 No
+Extract Air Grille (Ref.EG)
+G D3060.10.233100 Ref.EG-02 1 No
+FA Sand Trap Louver (Flush Mounted)
+H D3060.10.233100 300 x 300mm 1 No
+J D3060.10.233100 450 x 300mm 2 No
+K D3060.10.233100 500 x 300mm 2 No
+Exhuats Air Louver
+L D3060.10.233100 Exhaust air duct with goose neck with stainless steel 7 No
+insect wire mesh
+Carried to Collection AED
+June 2023 B2/SEC-Q/6 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Duct Accessories
+Volume Control Damper, (Ref. VCD)
+Supply and installation of volume control dampers
+including necessary fixing and fittings complete all in
+accordance with the specifications and drawings.
+A D3060.233000 100 x 100mm 1 No
+B D3060.233000 150 x 100mm 4 No
+C D3060.233000 150 x 150mm 4 No
+D D3060.233000 225 x 225mm 2 No
+E D3060.233000 300 x 200mm 1 No
+F D3060.233000 600 x 150mm 1 No
+G D3060.233000 1300 x 200mm 1 No
+Non Return Damper, (Ref. NRD)
+Supply and installation of non return dampers including
+necessary fixing and fittings complete all in accordance
+with the specifications and drawings.
+J D3060.233000 150 x 100mm 1 No
+K D3060.233000 150 x 150mm 6 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/7 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Miscellaneous
+A D3060.233000 Allow for heavy duty G.I tray in roof area refrigerant
+pipes
+1 Item
+B D3060.233000 Allow for aluminum cladding for exposed ducts and
+refrigerant pipes
+1 Item
+Sundries
+C D3060.233000 Allow for access panels
+1 Item
+D D3060.233000 Allow for starting up, pressure testing, complete testing
+and commissioning and balancing for all HVAC
+system, including all necessary preparations and 1 Item
+attendance for Authority approvals.
+E D3060.233000 Fire sealant around the pipes and ducts
+1 Item
+F D3060.233000 Labelling on pipes and ducts
+1 Item
+Carried to Collection AED
+June 2023 B2/SEC-Q/8 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS
+PIPEWORKS, FITTINGS & INSULATION
+Pipes for Sewerage, rain water and vent system with
+joints as per specification, complete including fittings,
+expansion fittings, rodding eye, antivibration hangers
+and supports, connection to manholes all in accordance
+with the drawing and specifications, and as required by
+the concerned authorities.
+Soil, Waste, Vent & Rainwater Pipe
+Above Ground
+A D2010.40.221116 Pipe, 110 mm diameter 86 m
+B D2010.40.221116 Pipe, 82 mm diameter 60 m
+C D2010.40.221116 Pipe, 50 mm diameter 9 m
+D D2010.40.221116 Pipe, 40 mm diameter 7 m
+E D2010.40.221116 Pipe, 32 mm diameter 8 m
+Below Ground
+F D2010.40.221116 Pipe, 160 mm diameter 2 m
+G D2010.40.221116 Pipe, 110 mm diameter 7 m
+H D2010.40.221116 Pipe, 82 mm diameter 8 m
+Condensate Pipe Work
+Supply and install condensate insulated drain pipe , to
+the nearest drain point, all in accordance with the
+specifications and drawings.
+J D2010.40.221116 25 mm diameter 25 m
+Carried to Collection AED
+June 2023 B2/SEC-Q/9 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+Gully Trap
+Supply & installation of Gully Trap in compliance to
+authority standards and as per authority requirement, all
+in accordance with the specifications and drawings.
+A D20.220000 Gully trap, Size (300mm x 300mm) 1 No
+Manhole covers
+Supply and install covers for the manholes complete
+with all accessories and requirements as per the
+concerned Authority regulations all in accordance with
+the specifications and drawings.
+Double seal heavy duty
+B D20.220000 Ref; MH-01 (FIC), size 600mm x 600mm 1 No
+Double sealed
+C D20.220000 Water tank manhole cover, size 800mm x 800mm 1 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/10 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+DRAINAGE SPECIALITIES
+Floor Trap
+Supply & Installation floor drain with cover & all in
+accordance with specifications and drawings.
+A D2020.221300 Ref. FT/FD 8 No
+Floor Clean out
+Supply and installation of FCO all in accordance with
+the specification and drawings.
+B D2020.221300 Ref. FCO 3 No
+Balcony drain
+Supply and installation of balcony drain with cover
+complete all in accordance with specifications and
+drawings.
+C D2020.221300 Ref. BD 1 No
+Rain Water Outlet
+Supply and installation of RWO all in accordance with
+the specification and drawings.
+D D2020.221300 Ref. RWO 3 No
+Shower Drain
+Supply and installation of shower drain all in
+accordance with the specification and drawings.
+E D2020.221300 Ref. SD 4 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/11 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+DRAINAGE SPECIALITIES (Cont'd)
+Vent Cowl
+Supply and installation of Vent Cowl all in accordance
+with the specification and drawings.
+A D2020.221300 Vent Cowl 4 No
+Clean out
+Supply and installation of CO all in accordance with
+the specification and drawings.
+B D2020.221300 Ref. CO 13 No
+Catch basin with stand trap
+Supply and installation of catch basin with sand trap
+all in accordance with the specification and drawings.
+C D2020.221300 Ref. CB 1 No
+Sanitary Equipments & Fixtures
+Complete installation of sanitary fixtures & fittings; all
+in accordance with the drawings and specifications.
+D D2010.60.224123 Under counter wash basin 6 Nos
+E D2010.60.224123 Wash basin with pedestal and mixer 1 No
+F D2010.60.224123 Single lever wash basin mixer 6 Nos
+G D2010.60.224123 Floor stand WC concealed type with seat & cover 5 Nos
+H D2010.60.224123 Floor standing water closet with exposed flush tank 1 No
+J D2010.60.224123 Trigger hand spray set including wall holder 6 Nos
+K D2010.60.224123 Hand shower 5 Nos
+L D2010.60.224123 Bathtub with automatic waste & overflow 1 No
+M D2010.60.224123 Kitchen sink 1 No
+N D2010.60.224123 Concealed cistern flush plate 5 Nos
+P D2010.60.224123 Toilet paper holder 6 Nos
+Q D2010.60.224123 Towel rail 6 Nos
+R D2010.60.224123 Robe hook 6 Nos
+Carried to Collection AED
+June 2023 B2/SEC-Q/12 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+Sundries
+A D2010.60.224000 Allow for starting up, testing, commissioning for the
+above systems including labelling as required all in
+accordancewiththespecificationsanddrawingsandto
+1 Item
+the satisfaction of the Client and concerned Statutory
+Authority requirements.
+B D2010.60.224000 Allow for drawings, manuals and approvals.
+1 Item
+C D2010.60.224000 Allow for training
+1 Item
+D D2010.60.224000 Allow for labels, special tools, protective painting,
+decorative painting.
+1 Item
+E D2010.60.224000 Allow for liaison and coordination with Local
+Authorities.
+1 Item
+F D2010.60.224000 Allow for connection to sewerage network
+1 Item
+G D2010.60.224000 Rain water discharge with SS 316 flapper cover 2 No.
+H D2010.60.224000 Balcony drain discharge with SS 316 flapper cover 1 No.
+J D2010.60.224000 Rain water discharge 1 No.
+Carried to Collection AED
+June 2023 B2/SEC-Q/13 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS
+Water Main Connection
+A D2010.40.221116 Allow for connection to DEWA main line all in 1 Item
+accordance with the specifications and drawings.
+Water Meter
+B D2010.40.221116 InstallationonlyofDEWAmainwatermeter,complete
+with all accessories in accordance with the
+specificationsanddrawingsandasrequiredbyDEWA. 1 Item
+All access requirements to be as per DEWA standards.
+Water Distribution Piping
+Cold Water System
+Supply and installation of Polypropylene pipes for cold
+water distribution including valves, fittings, fixtures,
+accessories and vents concealed or exposed all in
+accordance with the specification and drawings.
+C D2010.40.221116 Pipe, 15 mm diameter. 20 m
+D D2010.40.221116 Pipe, 20 mm diameter. 23 m
+E D2010.40.221116 Pipe, 25 mm diameter. 23 m
+F D2010.40.221116 Pipe, 32 mm diameter. 11 m
+G D2010.40.221116 Pipe, 40 mm diameter. 6 m
+H D2010.40.221116 Pipe; 15mm diameter below ground 13 m
+J D2010.40.221116 Pipe; 32mm diameter below ground (Filling line) 11 m
+K D2010.40.221116 Pipe; 40mm diameter below ground 5 m
+L D2010.40.221116 Pipe; 50mm diameter below ground (Suction line) 3 m
+Carried to Collection AED
+June 2023 B2/SEC-Q/14 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Hot Water System
+Supply and installation of Polypropylene pipes for hot
+water distribution including, valves, fittings, fixtures,
+accessories and vents concealed or exposed all in
+accordance with the specification and drawings.
+A D2010.40.221116 Pipe, 15 mm diameter. 9 m
+B D2010.40.221116 Pipe, 20 mm diameter. 25 m
+C D2010.40.221116 Pipe, 25 mm diameter. 1 m
+D D2010.40.221116 Pipe, 32 mm diameter. 16 m
+Supply and installation of insulation for hot water pipes
+all in accordance with the specification and drawings.
+E D2010.40.221116 Pipe, 15 mm diameter. 9 m
+F D2010.40.221116 Pipe, 20 mm diameter. 25 m
+G D2010.40.221116 Pipe, 25 mm diameter. 1 m
+H D2010.40.221116 Pipe, 32 mm diameter. 16 m
+PEX pipes
+Supply and installation of PEX pipes including PVC
+sleeves, fittings and accessories for concealed or
+exposed installations, thermal expansion joints, all in
+accordance with specification and drawings.
+J D2010.40.221116 Pipe; 16mm diameter 91 m
+K D2010.40.221116 Pipe; 20mm diameter 5 m
+Plumbing Valves
+Supply and installation of following valves, complete
+with all accessories all in accordance with the
+specifications and drawings.
+Isolation Valve
+L D2010.221100 15 mm diameter 2 No
+M D2010.221100 20 mm diameter 12 No
+N D2010.221100 25 mm diameter 6 No
+P D2010.221100 32 mm diameter 2 No
+Q D2010.221100 40 mm diameter (NC) 1 No
+Carried to Collection AED
+June 2023 B2/SEC-Q/15 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Plumbing Valves (Cont'd)
+Non Return Valve
+A D2010.221100 25 mm diameter 1 No
+Other Valves
+B D2010.221100 Automatic Air Vent (AAV) 2 No
+Bibtap
+C D2010.221100 15 mm diameter 3 No
+Water Distribution Pumps & Accessories
+Cold Water Booster Pump
+D D2010.20.221123.13 Supply of complete set of cold water booster pump
+working with built-in VFD with intergral control
+panel,Built in expaonsion vessel. (CWBP - 1) (Self-
+priming pump) 1.8L/s @3.4 bar with pressure vessel
+(10ltrs),baseframe,checkvalve,strainers,gatevalve, 1 Set
+non-return valve,flex,accumulators, and all control
+wiring, vibration isolators, pressure gauge, pressure
+sensor all in accordance with the specification and
+drawings.
+E D2010.20.221123.13 Completer installation of cold water booster pump
+working with built-in VFD with intergral control
+panel,Built in expaonsion vessel. (CWBP - 1) (Self-
+priming pump) 1.8L/s @3.4 bar with pressure vessel
+(10ltrs),baseframe,checkvalve,strainers,gatevalve, 1 Set
+non-return valve,flex,accumulators, and all control
+wiring, vibration isolators, pressure gauge, pressure
+sensor all in accordance with the specification and
+drawings..
+Carried to Collection AED
+June 2023 B2/SEC-Q/16 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Solar Water Heater
+Supply of solar water heaters complete , including all
+necessary accessories,thermostatic mixing valve, safety
+valve, supports and hangers all in accordance with the
+specifications and drawings.
+A D2010.221100 Solar water heater (Ref.SWH-1) ,Capacity 300 Liters 1 No
+Installation of solar water heaters complete , including
+all necessary accessories,thermostatic mixing valve,
+safety valve, supports and hangers all in accordance
+with the specifications and drawings.
+B D2010.221100 Solar water heater (Ref.SWH-1) ,Capacity 300 Liters 1 No
+Water Tanks
+Supply and installation of Under ground buried
+polyethylene water tank with all related supply piping
+and accessories including the float valve, gate valves,
+union, inlets, outlets,overflow pipe and terminate with
+vent cowl & wire mesh at L/L,vent pipe with
+termination with vent cowl and wire mesh at L/L, water
+tank cover with threading arrangement , drain, strainer
+and foot valve all in accordance with the specification
+and drawings .
+C D2010.221100 Water capacity 3.5m3 (1000 Imp. Gallon) - 2450 (L) x 1 Item
+1625 dia x 1625 (H)
+Carried to Collection AED
+June 2023 B2/SEC-Q/17 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Sanitarywares
+A D20.220000 Installation of water supply connections to
+sanitarywares including all piping, fittings, accessories
+etc complete all in accordance with the drawings and 1 Item
+specifications
+Carried to Collection AED
+June 2023 B2/SEC-Q/18 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+LPG PIPES, FITTINGS & ACCESSORIES
+A D90.240000 Supply and installation of LPG system as per the scope 1 Item
+described below : -
+1 - Conduit provision between gas detector to solenoid
+valve & from gas switch to solenoid valve shall be
+installed.
+2 - Provide necessary sleeves with required sealant for
+gas pipes from plot limit to kitchen through gas meter.
+3 - Conduit provision for gas switch, gas detector and
+solenoid valve with all accessories.
+4 - Supply and installation of gas switch
+5 - Power provision wherever required
+6 - Co-ordinate with Main Contractor for provising
+access door of size 250 x 250mm2 and required
+builders work for transition fittings.
+7 - Contractor shall be provide 82mm UPVC sleeves
+frm plot limit to the kitchen.
+8 - Provision for gas detector shall be coordinate with
+cooker.
+Carried to Collection AED
+June 2023 B2/SEC-Q/19 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+ADDITIONAL ITEMS
+The tenderer is to list here below anyadditional items,
+shown on the drawings mentioned in the specification
+or required for the satisfactory completion of this
+section but not mentioned herein, any items not listed
+below shall be deemed to be included.
+Carried to Collection A E D
+June 2023 B2/SEC-Q/20 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+COLLECTION
+From Page B2/SEC-Q/1
+From Page B2/SEC-Q/2
+From Page B2/SEC-Q/3
+From Page B2/SEC-Q/4
+From Page B2/SEC-Q/5
+From Page B2/SEC-Q/6
+From Page B2/SEC-Q/7
+From Page B2/SEC-Q/8
+From Page B2/SEC-Q/9
+From Page B2/SEC-Q/10
+From Page B2/SEC-Q/11
+From Page B2/SEC-Q/12
+From Page B2/SEC-Q/13
+From Page B2/SEC-Q/14
+From Page B2/SEC-Q/15
+From Page B2/SEC-Q/16
+From Page B2/SEC-Q/17
+From Page B2/SEC-Q/18
+From Page B2/SEC-Q/19
+From Page B2/SEC-Q/20
+BILL NO. 2 / SECTION Q - MECHANICAL INSTALLATION
+AED
+CARRIED TO SUMMARY
+June 2023 B2/SEC-Q/21 Rev.00BILL NO. 2
+TOWN HOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATIONDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION
+Building Power Supply Authority Coordination and
+Associated Works
+A D50.260000 Allow for all associated work and attendance on
+authorities for obtaining permanent building power
+supply and successful handing over of the project, in
+accordance with the specifications and drawings, 1 Item
+authority regulation and requirement and up to the
+satisfaction of the Engineer, but not limited to the
+following activities:
+B D50.260000 Preparation of necessary drawings and documents,
+submission, follow-up, revisions to incorporate
+Authority comments and obtain all relevant and
+necessary authority approval 1 Item
+C D50.260000 Preparation, submission and follow up of necessary
+application of power supply, estimate and for all other
+activities related with building Power supply.
+1 Item
+D D50.260000 Arrange Authority inspections, complying with
+comments, and follow up for building energization.
+1 Item
+Carried to Collection A E D
+June 2023 B2/SEC-R/1 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES
+Switches & Push Buttons
+Supply of switch & push button including all necessary
+wires, conduits, junction boxes, all necessary fittings
+and accessories, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5030.50.262726 One way one gang switch 12 No
+B D5030.50.262726 One way one gang switch - W/P 1 No
+C D5030.50.262726 One way two gang switch 6 No
+D D5030.50.262726 One way three gang switch 3 No
+E D5030.50.262726 Two way one gang switch 8 No
+F D5030.50.262726 Two way two gang switch 2 No
+G D5030.50.262726 Door bell 1 No
+H D5030.50.262726 Push button for door bell 1 No
+Carried to Collection AED
+June 2023 B2/SEC-R/2 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Switches & Push Buttons (Cont'd)
+Install and terminate switch & push points including
+supplying and installation of all necessary wires,
+conduits, junction boxes, all necessary fittings and
+accessories, all in accordance with the specifications
+and drawings, incorporating the relevant local authority
+regulations. All item finishes to be coordinated and
+approved with the client ID department
+A D5030.50.262726 One way one gang switch 12 No
+B D5030.50.262726 One way one gang switch - W/P 1 No
+C D5030.50.262726 One way two gang switch 6 No
+D D5030.50.262726 One way three gang switch 3 No
+E D5030.50.262726 Two way one gang switch 8 No
+F D5030.50.262726 Two way two gang switch 2 No
+G D5030.50.262726 Door bell 1 No
+H D5030.50.262726 Push button for door bell 1 No
+Carried to Collection AED
+June 2023 B2/SEC-R/3 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Sockets & Outlets
+Supply of sockets & conduits including all necessary
+wires, conduits, junction boxes, cover plates, all
+necessary fittings and accessories, all in accordance with
+the specifications and drawings, incorporating the
+relevant local authority regulations. All item finishes to
+be coordinated and approved by the client ID department
+A D5030.50.262726 13A Single switched socket outlet 28 No
+B D5030.50.262726 13A Twin switched socket outlet 2 No
+C D5030.50.262726 13A Switched socket outlet weather proof type
+3 No
+D D5030.50.262726 20A Flex outlet with DP switch near equipmet
+2 No
+(Washing machine & Dishwasher)
+E D5030.50.262726 20A Double pole switch with neon indicator
+3 No
+F D5030.50.262726 13A Switched spur outlet with neon indicator for FCU
+5 No
+above false ceiling
+G D5030.50.262726 13/20A Unswitched spur outlet for gas detector & gas 2
+No
+ignitor
+J D5030.50.262726 Unswitched 13A spur outlet for FACP/repeater panel 3 No
+K D5030.50.262726 Switched spur outlet for WIFI 3 No
+L D5030.50.262726 External area junction box for both light & power with 1
+two terminals, IP55 No
+M D5030.50.262726 Flex outlet for kitchen hood 1 No
+N D5030.50.262726 Exhaust fan ceiling rose connection point 7 No
+Carried to Collection AED
+June 2023 B2/SEC-R/4 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Sockets & Outlets (Cont'd)
+Install and terminate sockets & outlets including all
+necessary wires, conduits, junction boxes, all necessary
+fittings and accessories, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5030.50.262726 13A Single switched socket outlet 28
+No
+B D5030.50.262726 13A Twin switched socket outlet 2
+No
+C D5030.50.262726 13A Switched socket outlet weather proof type
+3 No
+D D5030.50.262726 20A Flex outlet with DP switch near equipmet
+2 No
+(Washing machine & Dishwasher)
+E D5030.50.262726 20A Double pole switch with neon indicator
+3 No
+F D5030.50.262726 13A Switched spur outlet with neon indicator for FCU
+5 No
+above false ceiling
+G D5030.50.262726 13/20A Unswitched spur outlet for gas detector & gas 2
+No
+ignitor
+J D5030.50.262726 Unswitched 13A spur outlet for FACP/repeater panel 3
+No
+K D5030.50.262726 Switched spur outlet for WIFI 3
+No
+L D5030.50.262726 External area junction box for both light & power with 1
+No
+two terminals, IP55
+M D5030.50.262726 Flex outlet for kitchen hood 1
+No
+N D5030.50.262726 Exhaust fan ceiling rose connection point 7
+No
+Carried to Collection AED
+June 2023 B2/SEC-R/5 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+ISOLATORS/DISCONNECT SWITCHES
+Supply, install, test, connect & commission, inclusive
+of all accessories and complete with wires,all cable
+terminations, for connection to pump,AC etc. all in
+accordance with the specifications and drawings.
+A D5020.30.262716 20A SP Isolator (W.P) 3 No
+B D5020.30.262716 25A SP Isolator (W.P) 1 No
+C D5020.30.262716 32A SP Isolator (W.P) 2 No
+D D5020.30.262716 32A TP Isolator (W.P) 1 No
+KWH METERS & METERING CABINET
+E D50.260000 Supply and installation of kWH metering cabinet (W/P
+recessed in the wall) all in accordance with the
+1 No
+specifications and drawings.
+F D50.260000 Pulling of incomer feeder cable from plot limit sleeve
+and termination to KWH meters as specified and as per
+Authority regulation all in accordance with the 1 No
+specification and drawings and to the complete
+satisfaction of the Engineer.
+PANEL BOARDS
+Distribution Boards
+Supply and installation of Distribution Boards with
+necessary fittings and accessories all in accordance with
+the specifications and drawings.
+G D5020.30.262416 Ref. DB - GF 1 No
+H D5020.30.262416 Ref. DB - FF 1 No
+Carried to Collection AED
+June 2023 B2/SEC-R/6 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+Power Cables & Wires
+Supply, install and connect/terminate including testing
+of cables all in accordance with the specifications and
+drawings.
+From KWh Meter
+A D5020.30.260513 4C 16mm2 XLPE/SWA/PVC Cu. + 1C 16mm2 Y/G
+11 m
+PVC Cu. As ECC to DB-GF
+From DB-GF
+B D5020.30.260513 4 x 1C 25mm2 Cu./PVC + 1 x 1C 16mm2 Y/G
+5 m
+Cu./PVC as ECC to DB-FF
+Ducts
+C D5020.30.260536 100mm uPVC duct 15 m
+D D5020.30.260536 50mm uPVC conduit 6 m
+E D5020.30.260536 50mm PVC conduit 4 m
+Trunking
+F D5020.30.260536 100 mm G.I trunking with cover 11 m
+G D5020.30.260536 50 mm G.I trunking with cover 2 m
+Earthing System
+H G4010.70.337900 Supply, install and connect earthing systems including
+earth stranded bare copper conductor for earthing
+network, connectors, clamps, test links, excavation and
+backfilling as mentioned on drawings. The earthing
+1 Item
+system has to be installed for a perfect operation in
+accordance with the requirement of the Engineer and
+the Local Authorities and as per the specifications and
+drawings.
+Carried to Collection AED
+June 2023 B2/SEC-R/7 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+LIGHTING POINTS AND FITTINGS
+Lighting Points
+Supply, install, terminate and test all lighting points
+including all necessary wires, conduits, junction boxes,
+specified lighting control switches, all necessary fittings
+and accessories, supplied from respective MCB
+distribution boards, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5040.50.265100 Lighting points 64 No
+Light Fittings
+Installation of lighting fixtures all in accordance with
+the specifications and drawings and in accordance with
+the final Client's ID approval.
+B D5040.50.265100 Ceiling rose pendant light with 50W E27 GLS LED
+2 No
+bulb, 3000K, IP20. Ref.CH
+C D5040.50.265100 Ceiling rose pendant light with 50W E27 GLS LED
+7 No
+bulb, 3000K, IP20. Ref.CH1
+D D5040.50.265100 8W,3000KLEDlightrecessedmodulardownlight,die
+cast aluminum white body tempered glass diffuser 15 No
+1105lm, IP20. Ref.D1
+E D5040.50.265100 15W LED Surface mounted light,die cast aluminum
+powder coated, opal/pmma diffuser,warm light 1 No
+IP44.Ref.D2
+F D5040.50.265100 Downlight 18W 3000Klight , recessed modulardown
+2 No
+light white body, IP44, 85lm/W. Ref.D3
+G D5040.50.265100 20W LED recessed down light, die cast aluminum
+powder coated, opal/pmma diffuser, warm light 1 No
+IP65.Ref.D4
+Carried to Collection AED
+June 2023 B2/SEC-R/8 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+LIGHTING POINTS AND FITTINGS (Cont'd)
+Light Fittings (Cont'd)
+A D5040.50.265100 15W, 3000K LED light recessed modular down light,
+die cast aluminum white bodytempered glassdiffuser, 8 No
+IP44 1105lm.Ref.T1
+B D5040.50.265100 Spot light 18W 3000K LED light recessed modular
+donw light, die cast aluminum white body tempered 6 No
+glass diffuser, IP44. Ref.T2
+C D5040.50.265100 2 x 3W LED AC, 220 - 240, 350lm, wall light 100 x
+100 x 100mm, IP20, 3000K.Ref.W1 6 No
+D D5040.50.265100 LED recessed step light black color IP55, 3W LED
+electronic built-in, IP65. Ref.W2 14 No
+E D5040.50.265100 Ceiling mounted, LED 20W, IP65. Ref.W3 2 No
+Carried to Collection AED
+June 2023 B2/SEC-R/9 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+TELEPHONE & INTERCOM SYSTEM
+Supply, install, test, telephone system connect and
+commission inclusive of all cabling and containment,
+socket outlets all in accordance with the relevant
+service provider's regulations, rules, recommendation
+and requirements and in accordance with the
+specifications and drawings.
+A D6010.10.272100 Single RJ45 Telephone/Data Outlet 6 No
+B D6010.10.272100 Double RJ45 Outlet (Tel/Data) 1 No
+C D6010.10.272100 WIFI outlet connection with CAT6 cable and RJ45 plug
+only without cover plate (WAP by final user) 3 No
+D D6010.10.272100 Intercom outlet provision only (25mm PVC conduit,
+pull rope and cover plate) 1 No
+E D6010.10.272100 Intercom entrance outlet provision only (25mm PVC
+conduit, pull rope and cover plate) 1 No
+F D6010.10.272100 12U Cabinet (450 x 450 x 150mm) 1 No
+G D6010.10.272100 Telephone junction box (225 x 225 x 75mm) 2 No
+Ducts / Conduits
+H D6010.10.272100 2nos. 50mm dia underground UPVC duct with 6mm
+nylon rope concrete encasement (by others) for
+incoming Tel. Cable 13 m
+Carried to Collection AED
+June 2023 B2/SEC-R/10 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+GENERAL
+A 60.600.6150.61500.01 Allow for permits, fees, inspections associated with the
+electrical installations by relevant utility and statutory
+authorities 1 Item
+B 60.600.6150.61500.02 Allow for all protective and decorative painting and
+cleaning of pipes, fittings and equipment.
+1 Item
+C 60.600.6150.61500.03 Allow for setting out works, marking positions of holes,
+mortices chases or the like. 1 Item
+D 60.600.6150.61500.04 Allow for testing and commissioning and production of
+test certificates.
+1 Item
+E 60.600.6150.61500.05 Allow for identification labels, plates, charts and
+identification of plant, equipment, cable, switches and
+the likes. 1 Item
+F 60.600.6150.61500.06 Allow for provision of operating and maintenance
+manuals. 1 Item
+G 60.600.6150.61500.07 Allow for providing shop drawings and coordinated
+shop drawings. 1 Item
+H 60.600.6150.61500.08 Allow for instructing selected employer's personnel on
+all the aspects of the system and equipment. 1 Item
+J 60.600.6150.61500.09 Allow for all builder works in relation to electrical
+installations. 1 Item
+K 60.600.6150.61500.10 Allow for sealant for electrical services.
+1 Item
+Carried to Collection AED
+June 2023 B2/SEC-R/11 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+ADDITIONAL ITEMS
+The tenderer is to list herebelow any additional items,
+shown on the drawings mentioned in the specifications
+or required for the satisfactory completion of this
+section but not mentioned herein, any items not listed
+below shall be deemed to be included.
+Carried to Collection A E D
+June 2023 B2/SEC-R/12 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+COLLECTION
+From Page B2/SEC-R/1
+From Page B2/SEC-R/2
+From Page B2/SEC-R/3
+From Page B2/SEC-R/4
+From Page B2/SEC-R/5
+From Page B2/SEC-R/6
+From Page B2/SEC-R/7
+From Page B2/SEC-R/8
+From Page B2/SEC-R/9
+From Page B2/SEC-R/10
+From Page B2/SEC-R/11
+From Page B2/SEC-R/12
+BILL NO. 2 / SECTION R - ELECTRICAL INSTALLATION
+AED
+CARRIED TO SUMMARY
+June 2023 B2/SEC-R/13 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO 02. TOWNHOUSE LTH-5H-E
+SUMMARY
+Amount
+Section Description Page
+AED
+Q MECHANICAL INSTALLATION B2/SEC-Q/21
+R ELECTRICAL INSTALLATION B2/SEC-R/13
+BILL NO. 2 - MEP WORKS
+-
+CARRIED TO GENERAL SUMMARY
+June 2023 B2/S/1 Rev.00BILL NO. 3
+TOWN HOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATIONDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION
+HVAC WORKS
+DX Split unit
+Supply of DX split unit with inverter complete with
+indoor unit and outdoor unit including thermostats as
+required , also including hangers, vibration,
+canvas,vibration isolator and associated valves all
+necessary fittings and accessories including vibration
+isolating mounting all in accordance with the
+specifications and drawings.
+A D3030.70.238000 Ref. FCU-GF-01 1 No
+B D3030.70.238000 Ref. FCU-GF-02 1 No
+C D3030.70.238000 Ref. FCU-FF-01 1 No
+D D3030.70.238000 Ref. FCU-FF-02 1 No
+Installation of DX split unit with inverter complete with
+indoor unit and outdoor unit including thermostats as
+required , also including hangers, vibration,
+canvas,vibration isolator and associated valves all
+necessary fittings and accessories including vibration
+isolating mounting all in accordance with the
+specifications and drawings.
+E D3030.70.238000 Ref. FCU-GF-01 1 No
+F D3030.70.238000 Ref. FCU-GF-02 1 No
+G D3030.70.238000 Ref. FCU-FF-01 1 No
+H D3030.70.238000 Ref. FCU-FF-02 1 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/1 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC WORKS (Cont'd)
+Fans
+Supply of inline ducted centrifugal fans with sound
+absorbers, control panel and controls , anti-vibration
+steel base electrical connections, gasket with 3mm thk
+neoprene , all in accordance with the specifications and
+drawings.
+A D3030.70.238000 Ref. KEF-01 1 No
+B D3030.70.238000 Ref. EF-01 2 No
+C D3030.70.238000 Ref. EF-02 1 No
+Installation of inline ducted centrifugal fans with sound
+absorbers, control panel and controls , anti-vibration
+steel base electrical connections, gasket with 3mm thk
+neoprene , all in accordance with the specifications and
+drawings.
+D D3030.70.238000 Ref. KEF-01 1 No
+E D3030.70.238000 Ref. EF-01 2 No
+F D3030.70.238000 Ref. EF-02 1 No
+Carried to Collection A E D
+June 2023 B3/SEC-Q/2 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Refrigerant Piping
+Supply and installation of copper pipes for refrigerant
+piping, standard weight including all fittings, brackets,
+flanges, tees, expansion devices, hangers and
+accessories; all in accordance with the specification and
+drawings.
+A D3050.233000 Refrigerant pipes 79 m
+Duct Works
+Supply of pre-insulated air ducts, including seams,
+joints, hangers, supports, splitter, turning vanes, elbows
+and transformation complete with all necessary
+fittings, supports and accessories, all in accordance
+with the specifications and drawings.
+B D3060.233000 Supply and return air ducts 32 m2
+C D3060.233000 Fresh air ducts 4 m2
+D D3060.233000 Exhaust ducts 5 m2
+Installation of pre-insulated air ducts, including seams,
+joints, hangers, supports, splitter, turning vanes, elbows
+and transformation complete with all necessary
+fittings, supports and accessories, all in accordance
+with the specifications and drawings.
+E D3060.233000 Supply and return air ducts 32 m2
+F D3060.233000 Fresh air ducts 4 m2
+G D3060.233000 Exhaust ducts 5 m2
+Carried to Collection AED
+June 2023 B3/SEC-Q/3 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Duct Works (Cont'd)
+Supply and installation of supply, return and ventilation
+galvanized sheet metal air ducts, including seams,
+insulation, joints, hangers, supports, splitter, turning
+vanes, volume dampers (Measured seperately), elbows
+and transformation complete with duct sealants and
+flexible connections (duct sealant and flexible
+connections to be fire rated where needed) and all
+necessary fittings, supporst and accessories, all in
+accordance with the specifications and drawings.
+A D3060.233000 Fresh air ducts 9 m2
+B D3060.233000 Exhaust ducts 11 m2
+Carried to Collection AED
+June 2023 B3/SEC-Q/4 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Diffusers, Registers, and Grilles
+Supply and installation of extruded aluminum slot
+diffusers, squares diffusers, registers, grilles and linear
+grilles, complete with opposed blade volume dampers,
+wooden frames, fixings, with painting and all necessary
+accessories, all in accordance with the specifications
+and drawings.
+Supply Linear Bar Grille (Ref.SG)
+A D3060.10.233100 Ref.SG-2, 450 x 150mm 1 No
+B D3060.10.233100 Ref.SG-4, 600 x 150mm 1 No
+C D3060.10.233100 Ref.SG-5, 500 x 200mm 1 No
+D D3060.10.233100 Ref.SG-6, 600 x 200mm 1 No
+E D3060.10.233100 1300 x 150mm 1 No
+Return Linear Bar Grille (Ref.RG)
+F D3060.10.233100 Ref.RG-2, 450 x 150mm 1 No
+G D3060.10.233100 Ref.RG-4, 600 x 150mm 1 No
+H D3060.10.233100 Ref.RG-5, 500 x 200mm 1 No
+J D3060.10.233100 Ref.RG-6, 600 x 200mm 1 No
+K D3060.10.233100 1300 x 150mm 1 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/5 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Diffusers, Registers, and Grilles (Cont'd)
+Supply Ceiling Diffusers (Ref.SD)
+A D3060.10.233100 Ref.SD1, 150 x 150mm 5 No
+Return Ceiling Diffusers (Ref.RD)
+B D3060.10.233100 Ref.RD1, 150 x 150mm 3 No
+Extract Air (Ref.ED)
+C D3060.10.233100 Ref.ED1, 150 x 150mm 1 No
+D D3060.10.233100 Ref.ED2, 150mm dia 3 No
+Extract Air Grille (Ref.EG)
+E D3060.10.233100 Ref.EG-02 1 No
+FA Sand Trap Louver (Flush Mounted)
+F D3060.10.233100 300 x 300mm 2 No
+G D3060.10.233100 450 x 300mm 2 No
+Exhuats Air Louver
+H D3060.10.233100 Exhaust air duct with goose neck with stainless steel 4 No
+insect wire mesh
+Carried to Collection AED
+June 2023 B3/SEC-Q/6 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Duct Accessories
+Volume Control Damper, (Ref. VCD)
+Supply and installation of volume control dampers
+including necessary fixing and fittings complete all in
+accordance with the specifications and drawings.
+A D3060.233000 150 x 100mm 5 No
+B D3060.233000 150 x 150mm 2 No
+C D3060.233000 200 x 100mm 1 No
+D D3060.233000 250 x 250mm 1 No
+E D3060.233000 450 x 300mm 1 No
+F D3060.233000 600 x 200mm 1 No
+Non Return Damper, (Ref. NRD)
+Supply and installation of non return dampers including
+necessary fixing and fittings complete all in accordance
+with the specifications and drawings.
+G D3060.233000 150 x 100mm 2 No
+H D3060.233000 150 x 150mm 2 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/7 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+HVAC (Cont'd)
+Miscellaneous
+A D3060.233000 Allow for heavy duty G.I tray in roof area refrigerant
+pipes
+1 Item
+B D3060.233000 Allow for aluminum cladding for exposed ducts and
+refrigerant pipes
+1 Item
+Sundries
+C D3060.233000 Allow for access panels
+1 Item
+D D3060.233000 Allow for starting up, pressure testing, complete testing
+and commissioning and balancing for all HVAC
+system, including all necessary preparations and 1 Item
+attendance for Authority approvals.
+E D3060.233000 Fire sealant around the pipes and ducts
+1 Item
+F D3060.233000 Labelling on pipes and ducts
+1 Item
+Carried to Collection AED
+June 2023 B3/SEC-Q/8 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS
+PIPEWORKS, FITTINGS & INSULATION
+Pipes for Sewerage, rain water and vent system with
+joints as per specification, complete including fittings,
+expansion fittings, rodding eye, antivibration hangers
+and supports, connection to manholes all in accordance
+with the drawing and specifications, and as required by
+the concerned authorities.
+Soil, Waste, Vent & Rainwater Pipe
+Above Ground
+A D2010.40.221116 Pipe, 110 mm diameter 53 m
+B D2010.40.221116 Pipe, 82 mm diameter 52 m
+C D2010.40.221116 Pipe, 50 mm diameter 6 m
+D D2010.40.221116 Pipe, 40 mm diameter 5 m
+E D2010.40.221116 Pipe, 32 mm diameter 4 m
+Below Ground
+F D2010.40.221116 Pipe, 160 mm diameter 1 m
+G D2010.40.221116 Pipe, 110 mm diameter 11 m
+H D2010.40.221116 Pipe, 82 mm diameter 12 m
+Condensate Pipe Work
+Supply and install condensate insulated drain pipe , to
+the nearest drain point, all in accordance with the
+specifications and drawings.
+J D2010.40.221116 25 mm diameter 21 m
+Carried to Collection AED
+June 2023 B3/SEC-Q/9 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+Gully Trap
+Supply & installation of Gully Trap in compliance to
+authority standards and as per authority requirement, all
+in accordance with the specifications and drawings.
+A D20.220000 Gully trap, Size (300mm x 300mm) 1 No
+Manhole covers
+Supply and install covers for the manholes complete
+with all accessories and requirements as per the
+concerned Authority regulations all in accordance with
+the specifications and drawings.
+Double seal heavy duty
+B D20.220000 Ref; MH-01 (FIC), size 600mm x 600mm 1 No
+Double sealed
+C D20.220000 Water tank manhole cover, size 800mm x 800mm 1 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/10 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+DRAINAGE SPECIALITIES
+Floor Trap
+Supply & Installation floor drain with cover & all in
+accordance with specifications and drawings.
+A D2020.221300 Ref. FT/FD 5 No
+Floor Clean out
+Supply and installation of FCO all in accordance with
+the specification and drawings.
+B D2020.221300 Ref. FCO 2 No
+Balcony drain
+Supply and installation of balcony drain with cover
+complete all in accordance with specifications and
+drawings.
+C D2020.221300 Ref. BD 2 No
+Rain Water Outlet
+Supply and installation of RWO all in accordance with
+the specification and drawings.
+D D2020.221300 Ref. RWO 1 No
+Shower Drain
+Supply and installation of shower drain all in
+accordance with the specification and drawings.
+E D2020.221300 Ref. SD 2 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/11 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+DRAINAGE SPECIALITIES (Cont'd)
+Vent Cowl
+Supply and installation of Vent Cowl all in accordance
+with the specification and drawings.
+A D2020.221300 Vent Cowl 4 No
+Clean out
+Supply and installation of CO all in accordance with
+the specification and drawings.
+B D2020.221300 Ref. CO 10 No
+Catch basin with stand trap
+Supply and installation of catch basin with sand trap
+all in accordance with the specification and drawings.
+C D2020.221300 Ref. CB 1 No
+Sanitary Equipments & Fixtures
+Complete installation of sanitary fixtures & fittings; all
+in accordance with the drawings and specifications.
+D D2010.60.224123 Under counter wash basin 3 Nos
+E D2010.60.224123 Single lever wash basin mixer 3 Nos
+F D2010.60.224123 Floor stand WC concealed type with seat & cover 3 Nos
+G D2010.60.224123 Trigger hand spray set including wall holder 3 Nos
+H D2010.60.224123 Hand shower 3 Nos
+J D2010.60.224123 Bathtub with automatic waste & overflow 1 No
+K D2010.60.224123 Kitchen sink 1 No
+L D2010.60.224123 Concealed cistern flush plate 3 Nos
+M D2010.60.224123 Toilet paper holder 3 Nos
+N D2010.60.224123 Towel rail 3 Nos
+P D2010.60.224123 Robe hook 3 Nos
+Carried to Collection AED
+June 2023 B3/SEC-Q/12 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+DRAINAGE WORKS (Cont'd)
+Sundries
+A D2010.60.224000 Allow for starting up, testing, commissioning for the
+above systems including labelling as required all in
+accordancewiththespecificationsanddrawingsandto
+1 Item
+the satisfaction of the Client and concerned Statutory
+Authority requirements.
+B D2010.60.224000 Allow for drawings, manuals and approvals.
+1 Item
+C D2010.60.224000 Allow for training
+1 Item
+D D2010.60.224000 Allow for labels, special tools, protective painting,
+decorative painting.
+1 Item
+E D2010.60.224000 Allow for liaison and coordination with Local
+Authorities.
+1 Item
+F D2010.60.224000 Allow for connection to sewerage network
+1 Item
+G D2010.60.224000 Rain water discharge with SS 316 flapper cover 1 No.
+H D2010.60.224000 Balcony drain discharge with SS 316 flapper cover 2 No.
+Carried to Collection AED
+June 2023 B3/SEC-Q/13 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS
+Water Main Connection
+A D2010.40.221116 Allow for connection to DEWA main line all in 1 Item
+accordance with the specifications and drawings.
+Water Meter
+B D2010.40.221116 InstallationonlyofDEWAmainwatermeter,complete
+with all accessories in accordance with the
+specificationsanddrawingsandasrequiredbyDEWA. 1 Item
+All access requirements to be as per DEWA standards.
+Water Distribution Piping
+Cold Water System
+Supply and installation of Polypropylene pipes for cold
+water distribution including valves, fittings, fixtures,
+accessories and vents concealed or exposed all in
+accordance with the specification and drawings.
+C D2010.40.221116 Pipe, 15 mm diameter. 8 m
+D D2010.40.221116 Pipe, 20 mm diameter. 22 m
+E D2010.40.221116 Pipe, 25 mm diameter. 26 m
+F D2010.40.221116 Pipe, 32 mm diameter. 4 m
+G D2010.40.221116 Pipe; 20mm diameter below ground 1 m
+H D2010.40.221116 Pipe; 32mm diameter below ground (Filling line) 22 m
+J D2010.40.221116 Pipe; 32mm diameter below ground 13 m
+K D2010.40.221116 Pipe; 50mm diameter below ground (Suction line) 2 m
+Carried to Collection AED
+June 2023 B3/SEC-Q/14 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Hot Water System
+Supply and installation of Polypropylene pipes for hot
+water distribution including, valves, fittings, fixtures,
+accessories and vents concealed or exposed all in
+accordance with the specification and drawings.
+A D2010.40.221116 Pipe, 15 mm diameter. 2 m
+B D2010.40.221116 Pipe, 20 mm diameter. 18 m
+C D2010.40.221116 Pipe, 25 mm diameter. 4 m
+D D2010.40.221116 Pipe, 32 mm diameter. 5 m
+Supply and installation of insulation for hot water pipes
+all in accordance with the specification and drawings.
+E D2010.40.221116 Pipe, 15 mm diameter. 2 m
+F D2010.40.221116 Pipe, 20 mm diameter. 18 m
+G D2010.40.221116 Pipe, 25 mm diameter. 4 m
+H D2010.40.221116 Pipe, 32 mm diameter. 5 m
+PEX pipes
+Supply and installation of PEX pipes including PVC
+sleeves, fittings and accessories for concealed or
+exposed installations, thermal expansion joints, all in
+accordance with specification and drawings.
+J D2010.40.221116 Pipe; 16mm diameter 48 m
+K D2010.40.221116 Pipe; 20mm diameter 5 m
+Plumbing Valves
+Supply and installation of following valves, complete
+with all accessories all in accordance with the
+specifications and drawings.
+Isolation Valve
+L D2010.221100 20 mm diameter 8 No
+M D2010.221100 25 mm diameter 6 No
+N D2010.221100 32 mm diameter 2 No
+P D2010.221100 32 mm diameter (NC) 1 No
+Carried to Collection AED
+June 2023 B3/SEC-Q/15 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Plumbing Valves (Cont'd)
+Non Return Valve
+A D2010.221100 25 mm diameter 1 No
+Other Valves
+B D2010.221100 Automatic Air Vent (AAV) 2 No
+Bibtap
+C D2010.221100 15 mm diameter 3 No
+Water Distribution Pumps & Accessories
+Cold Water Booster Pump
+D D2010.20.221123.13 Supply of complete set of cold water booster pump
+working with built-in VFD with intergral control
+panel,Built in expaonsion vessel. (CWBP - 1) (Self-
+priming pump) 1.3L/s @3.0 bar with pressure vessel
+(10 ltrs), base frame,check valve, strainers, gate valve,
+1 Set
+non-return valve,flex,accumulators, and all control
+wiring, vibration isolators, pressure gauge, pressure
+sensor all in accordance with the specification and
+drawings.
+E D2010.20.221123.13 Completer installation of cold water booster pump
+working with built-in VFD with intergral control
+panel,Built in expaonsion vessel. (CWBP - 1) (Self-
+priming pump) 1.3L/s @3.0 bar with pressure vessel
+(10 ltrs), base frame,check valve, strainers, gate valve, 1 Set
+non-return valve,flex,accumulators, and all control
+wiring, vibration isolators, pressure gauge, pressure
+sensor all in accordance with the specification and
+drawings.
+Carried to Collection AED
+June 2023 B3/SEC-Q/16 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Solar Water Heater
+Supply of solar water heaters complete , including all
+necessary accessories,thermostatic mixing valve, safety
+valve, supports and hangers all in accordance with the
+specifications and drawings.
+A D2010.221100 Solar water heater (Ref.SWH-1) ,Capacity 200 Liters 1 No
+Installation of solar water heaters complete , including
+all necessary accessories,thermostatic mixing valve,
+safety valve, supports and hangers all in accordance
+with the specifications and drawings.
+B D2010.221100 Solar water heater (Ref.SWH-1) ,Capacity 200 Liters 1 No
+Water Tanks
+Supply and installation of Under ground buried
+polyethylene water tank with all related supply piping
+and accessories including the float valve, gate valves,
+union, inlets, outlets,overflow pipe and terminate with
+vent cowl & wire mesh at L/L,vent pipe with
+termination with vent cowl and wire mesh at L/L, water
+tank cover with threading arrangement , drain, strainer
+and foot valve all in accordance with the specification
+and drawings .
+C D2010.221100 Water capacity 2.5m3 (700Imp. Gallon) - 2350 (L) x 1 Item
+1425 dia x 1425 (H)
+Carried to Collection AED
+June 2023 B3/SEC-Q/17 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+PLUMBING WORKS (Cont'd)
+Sanitarywares
+A D20.220000 Installation of water supply connections to
+sanitarywares including all piping, fittings, accessories
+1 Item
+etc complete all in accordance with the drawings and
+specifications
+Carried to Collection AED
+June 2023 B3/SEC-Q/18 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+LPG PIPES, FITTINGS & ACCESSORIES
+A D90.240000 Supply and installation of LPG system as per the scope 1 Item
+described below : -
+1 - Conduit provision between gas detector to solenoid
+valve & from gas switch to solenoid valve shall be
+installed.
+2 - Provide necessary sleeves with required sealant for
+gas pipes from plot limit to kitchen through gas meter.
+3 - Conduit provision for gas switch, gas detector and
+solenoid valve with all accessories.
+4 - Supply and installation of gas switch
+5 - Power provision wherever required
+6 - Co-ordinate with Main Contractor for provising
+access door of size 250 x 250mm2 and required
+builders work for transition fittings.
+7 - Contractor shall be provide 82mm UPVC sleeves
+frm plot limit to the kitchen.
+8 - Provision for gas detector shall be coordinate with
+cooker.
+Carried to Collection AED
+June 2023 B3/SEC-Q/19 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+MECHANICAL INSTALLATION (Cont'd)
+ADDITIONAL ITEMS
+The tenderer is to list here below anyadditional items,
+shown on the drawings mentioned in the specification
+or required for the satisfactory completion of this
+section but not mentioned herein, any items not listed
+below shall be deemed to be included.
+Carried to Collection A E D
+June 2023 B3/SEC-Q/20 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION Q - MECHANICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+COLLECTION
+From Page B3/SEC-Q/1
+From Page B3/SEC-Q/2
+From Page B3/SEC-Q/3
+From Page B3/SEC-Q/4
+From Page B3/SEC-Q/5
+From Page B3/SEC-Q/6
+From Page B3/SEC-Q/7
+From Page B3/SEC-Q/8
+From Page B3/SEC-Q/9
+From Page B3/SEC-Q/10
+From Page B3/SEC-Q/11
+From Page B3/SEC-Q/12
+From Page B3/SEC-Q/13
+From Page B3/SEC-Q/14
+From Page B3/SEC-Q/15
+From Page B3/SEC-Q/16
+From Page B3/SEC-Q/17
+From Page B3/SEC-Q/18
+From Page B3/SEC-Q/19
+From Page B3/SEC-Q/20
+BILL NO. 3 / SECTION Q - MECHANICAL INSTALLATION
+AED
+CARRIED TO SUMMARY
+June 2023 B3/SEC-Q/21 Rev.00BILL NO. 3
+TOWN HOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATIONDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION
+Building Power Supply Authority Coordination and
+Associated Works
+A D50.260000 Allow for all associated work and attendance on
+authorities for obtaining permanent building power
+supply and successful handing over of the project, in
+accordance with the specifications and drawings, 1 Item
+authority regulation and requirement and up to the
+satisfaction of the Engineer, but not limited to the
+following activities:
+B D50.260000 Preparation of necessary drawings and documents,
+submission, follow-up, revisions to incorporate
+Authority comments and obtain all relevant and
+necessary authority approval 1 Item
+C D50.260000 Preparation, submission and follow up of necessary
+application of power supply, estimate and for all other
+activities related with building Power supply.
+1 Item
+D D50.260000 Arrange Authority inspections, complying with
+comments, and follow up for building energization.
+1 Item
+Carried to Collection A E D
+June 2023 B3/SEC-R/1 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES
+Switches & Push Buttons
+Supply of switch & push button including all necessary
+wires, conduits, junction boxes, all necessary fittings
+and accessories, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5030.50.262726 One way one gang switch 9 No
+B D5030.50.262726 One way one gang switch - W/P 1 No
+C D5030.50.262726 One way two gang switch 2 No
+D D5030.50.262726 One way three gang switch 2 No
+E D5030.50.262726 Two way one gang switch 6 No
+F D5030.50.262726 Two way two gang switch 2 No
+G D5030.50.262726 Door bell 1 No
+H D5030.50.262726 Push button for door bell 1 No
+J D5030.50.262726 Motion sensor 1 No
+Carried to Collection AED
+June 2023 B3/SEC-R/2 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Switches & Push Buttons (Cont'd)
+Install and terminate switch & push points including
+supplying and installation of all necessary wires,
+conduits, junction boxes, all necessary fittings and
+accessories, all in accordance with the specifications
+and drawings, incorporating the relevant local authority
+regulations. All item finishes to be coordinated and
+approved with the client ID department
+A D5030.50.262726 One way one gang switch 9 No
+B D5030.50.262726 One way one gang switch - W/P 1 No
+C D5030.50.262726 One way two gang switch 2 No
+D D5030.50.262726 One way three gang switch 2 No
+E D5030.50.262726 Two way one gang switch 6 No
+F D5030.50.262726 Two way two gang switch 2 No
+G D5030.50.262726 Door bell 1 No
+H D5030.50.262726 Push button for door bell 1 No
+J D5030.50.262726 Motion sensor 1 No
+Carried to Collection AED
+June 2023 B3/SEC-R/3 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Sockets & Outlets
+Supply of sockets & conduits including all necessary
+wires, conduits, junction boxes, cover plates, all
+necessary fittings and accessories, all in accordance with
+the specifications and drawings, incorporating the
+relevant local authority regulations. All item finishes to
+be coordinated and approved by the client ID department
+A D5030.50.262726 13A Single switched socket outlet 22 No
+B D5030.50.262726 13A Twin switched socket outlet 2 No
+C D5030.50.262726 13A Switched socket outlet weather proof type
+2 No
+D D5030.50.262726 20A Flex outlet with DP switch near equipmet
+2 No
+(Washing machine & Dishwasher)
+E D5030.50.262726 20A Double pole switch with neon indicator
+3 No
+F D5030.50.262726 13A Switched spur outlet with neon indicator for FCU
+4 No
+above false ceiling
+G D5030.50.262726 13/20A Unswitched spur outlet for gas detector & gas 2
+No
+ignitor
+J D5030.50.262726 Unswitched 13A spur outlet for FACP/repeater panel 2 No
+K D5030.50.262726 Switched spur outlet for WIFI 3 No
+L D5030.50.262726 External area junction box for both light & power with 1
+two terminals, IP55 No
+M D5030.50.262726 Flex outlet for kitchen hood 1 No
+N D5030.50.262726 Exhaust fan ceiling rose connection point 4 No
+Carried to Collection AED
+June 2023 B3/SEC-R/4 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+WIRING DEVICES (Cont'd)
+Sockets & Outlets (Cont'd)
+Install and terminate sockets & outlets including all
+necessary wires, conduits, junction boxes, all necessary
+fittings and accessories, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5030.50.262726 13A Single switched socket outlet 22
+No
+B D5030.50.262726 13A Twin switched socket outlet 2
+No
+C D5030.50.262726 13A Switched socket outlet weather proof type
+2 No
+D D5030.50.262726 20A Flex outlet with DP switch near equipmet
+2 No
+(Washing machine & Dishwasher)
+E D5030.50.262726 20A Double pole switch with neon indicator
+3 No
+F D5030.50.262726 13A Switched spur outlet with neon indicator for FCU
+4 No
+above false ceiling
+G D5030.50.262726 13/20A Unswitched spur outlet for gas detector & gas 2
+No
+ignitor
+J D5030.50.262726 Unswitched 13A spur outlet for FACP/repeater panel 2
+No
+K D5030.50.262726 Switched spur outlet for WIFI 3
+No
+L D5030.50.262726 External area junction box for both light & power with 1
+No
+two terminals, IP55
+M D5030.50.262726 Flex outlet for kitchen hood 1
+No
+N D5030.50.262726 Exhaust fan ceiling rose connection point 4
+No
+Carried to Collection AED
+June 2023 B3/SEC-R/5 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+ISOLATORS/DISCONNECT SWITCHES
+Supply, install, test, connect & commission, inclusive
+of all accessories and complete with wires,all cable
+terminations, for connection to pump,AC etc. all in
+accordance with the specifications and drawings.
+A D5020.30.262716 20A SP Isolator (W.P) 4 No
+B D5020.30.262716 32A SP Isolator (W.P) 1 No
+C D5020.30.262716 32A TP Isolator (W.P) 1 No
+KWH METERS & METERING CABINET
+D D50.260000 Supply and installation of kWH metering cabinet (W/P
+recessed in the wall) all in accordance with the 1 No
+specifications and drawings.
+E D50.260000 Pulling of incomer feeder cable from plot limit sleeve
+and termination to KWH meters as specified and as per
+Authority regulation all in accordance with the 1 No
+specification and drawings and to the complete
+satisfaction of the Engineer.
+PANEL BOARDS
+Distribution Boards
+Supply and installation of Distribution Boards with
+necessary fittings and accessories all in accordance with
+the specifications and drawings.
+F D5020.30.262416 Ref. DB - GF 1 No
+G D5020.30.262416 Ref. DB - FF 1 No
+Carried to Collection AED
+June 2023 B3/SEC-R/6 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+Power Cables & Wires
+Supply, install and connect/terminate including testing
+of cables all in accordance with the specifications and
+drawings.
+From KWh Meter
+A D5020.30.260513 4C 16mm2 XLPE/SWA/PVC Cu. + 1C 16mm2 Y/G
+13 m
+PVC Cu. As ECC to DB-GF
+From DB-GF
+B D5020.30.260513 4 x 1C 16mm2 Cu./PVC + 1 x 1C 16mm2 Y/G
+5 m
+Cu./PVC as ECC to DB-FF
+Ducts
+C D5020.30.260536 100mm uPVC duct 17 m
+D D5020.30.260536 50mm uPVC conduit 12 m
+E D5020.30.260536 50mm PVC conduit 4 m
+Trunking
+F D5020.30.260536 100 mm G.I trunking with cover 13 m
+Earthing System
+G G4010.70.337900 Supply, install and connect earthing systems including
+earth stranded bare copper conductor for earthing
+network, connectors, clamps, test links, excavation and
+backfilling as mentioned on drawings. The earthing
+1 Item
+system has to be installed for a perfect operation in
+accordance with the requirement of the Engineer and
+the Local Authorities and as per the specifications and
+drawings.
+Carried to Collection AED
+June 2023 B3/SEC-R/7 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+LIGHTING POINTS AND FITTINGS
+Lighting Points
+Supply, install, terminate and test all lighting points
+including all necessary wires, conduits, junction boxes,
+specified lighting control switches, all necessary fittings
+and accessories, supplied from respective MCB
+distribution boards, all in accordance with the
+specifications and drawings, incorporating the relevant
+local authority regulations. All item finishes to be
+coordinated and approved with client ID department.
+A D5040.50.265100 Lighting points 38 No
+Light Fittings
+Installation of lighting fixtures all in accordance with
+the specifications and drawings and in accordance with
+the final Client's ID approval.
+B D5040.50.265100 Ceiling rose pendant light with 50W E27 GLS LED
+2 No
+bulb, 3000K, IP20. Ref.CH
+C D5040.50.265100 Ceiling rose pendant light with 50W E27 GLS LED
+5 No
+bulb, 3000K, IP20. Ref.CH1
+D D5040.50.265100 8W,3000KLEDlightrecessedmodulardownlight,die
+cast aluminum white body tempered glass diffuser 10 No
+1105lm, IP20. Ref.D1
+E D5040.50.265100 15W LED Surface mounted light,die cast aluminum
+powder coated, opal/pmma diffuser,warm light 1 No
+IP44.Ref.D2
+F D5040.50.265100 Downlight 18W 3000Klight , recessed modulardown
+2 No
+light white body, IP44, 85lm/W. Ref.D3
+G D5040.50.265100 20W LED recessed down light, die cast aluminum
+powder coated, opal/pmma diffuser, warm light 2 No
+IP65.Ref.D4
+Carried to Collection AED
+June 2023 B3/SEC-R/8 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+LIGHTING POINTS AND FITTINGS (Cont'd)
+Light Fittings (Cont'd)
+A D5040.50.265100 15W, 3000K LED light recessed modular down light,
+die cast aluminum white bodytempered glassdiffuser, 3 No
+IP44 1105lm.Ref.T1
+B D5040.50.265100 Spot light 18W 3000K LED light recessed modular
+donw light, die cast aluminum white body tempered 3 No
+glass diffuser, IP44. Ref.T2
+C D5040.50.265100 2 x 3W LED AC, 220 - 240, 350lm, wall light 100 x
+100 x 100mm, IP20, 3000K.Ref.W1 3 No
+D D5040.50.265100 LED recessed step light black color IP55, 3W LED
+electronic built-in, IP65. Ref.W2 5 No
+E D5040.50.265100 Ceiling mounted, LED 20W, IP65. Ref.W3 2 No
+Carried to Collection AED
+June 2023 B3/SEC-R/9 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+TELEPHONE & INTERCOM SYSTEM
+Supply, install, test, telephone system connect and
+commission inclusive of all cabling and containment,
+socket outlets all in accordance with the relevant
+service provider's regulations, rules, recommendation
+and requirements and in accordance with the
+specifications and drawings.
+A D6010.10.272100 Single RJ45 Telephone/Data Outlet 5 No
+B D6010.10.272100 Double RJ45 Outlet (Tel/Data) 1 No
+C D6010.10.272100 WIFI outlet connection with CAT6 cable and RJ45 plug
+only without cover plate (WAP by final user) 3 No
+D D6010.10.272100 Intercom outlet provision only (25mm PVC conduit,
+pull rope and cover plate) 1 No
+E D6010.10.272100 Intercom entrance outlet provision only (25mm PVC
+conduit, pull rope and cover plate) 1 No
+F D6010.10.272100 12U Cabinet (450 x 450 x 150mm) 1 No
+G D6010.10.272100 Telephone junction box (225 x 225 x 75mm) 1 No
+Ducts / Conduits
+H D6010.10.272100 2nos. 50mm dia underground UPVC duct with 6mm
+nylon rope concrete encasement (by others) for
+incoming Tel. Cable 13 m
+Carried to Collection AED
+June 2023 B3/SEC-R/10 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+GENERAL
+A 60.600.6150.61500.01 Allow for permits, fees, inspections associated with the
+electrical installations by relevant utility and statutory
+authorities 1 Item
+B 60.600.6150.61500.02 Allow for all protective and decorative painting and
+cleaning of pipes, fittings and equipment.
+1 Item
+C 60.600.6150.61500.03 Allow for setting out works, marking positions of holes,
+mortices chases or the like. 1 Item
+D 60.600.6150.61500.04 Allow for testing and commissioning and production of
+test certificates.
+1 Item
+E 60.600.6150.61500.05 Allow for identification labels, plates, charts and
+identification of plant, equipment, cable, switches and
+the likes. 1 Item
+F 60.600.6150.61500.06 Allow for provision of operating and maintenance
+manuals. 1 Item
+G 60.600.6150.61500.07 Allow for providing shop drawings and coordinated
+shop drawings. 1 Item
+H 60.600.6150.61500.08 Allow for instructing selected employer's personnel on
+all the aspects of the system and equipment. 1 Item
+J 60.600.6150.61500.09 Allow for all builder works in relation to electrical
+installations. 1 Item
+K 60.600.6150.61500.10 Allow for sealant for electrical services.
+1 Item
+Carried to Collection AED
+June 2023 B3/SEC-R/11 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+ELECTRICAL INSTALLATION (Cont'd)
+ADDITIONAL ITEMS
+The tenderer is to list herebelow any additional items,
+shown on the drawings mentioned in the specifications
+or required for the satisfactory completion of this
+section but not mentioned herein, any items not listed
+below shall be deemed to be included.
+Carried to Collection A E D
+COLLECTION
+June 2023 B3/SEC-R/12 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SECTION R - ELECTRICAL INSTALLATION
+BOQ Rate Amount
+Item Description Quantity Unit
+Code AED AED
+From Page B3/SEC-R/1
+From Page B3/SEC-R/2
+From Page B3/SEC-R/3
+From Page B3/SEC-R/4
+From Page B3/SEC-R/5
+From Page B3/SEC-R/6
+From Page B3/SEC-R/7
+From Page B3/SEC-R/8
+From Page B3/SEC-R/9
+From Page B3/SEC-R/10
+From Page B3/SEC-R/11
+From Page B3/SEC-R/12
+BILL NO. 3 / SECTION R - ELECTRICAL INSTALLATION
+AED
+CARRIED TO SUMMARY
+June 2023 B3/SEC-R/13 Rev.00DEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+BILL NO 03. TOWNHOUSE LTH-4H-M
+SUMMARY
+Amount
+Section Description Page
+AED
+Q MECHANICAL INSTALLATION B3/SEC-Q/21
+R ELECTRICAL INSTALLATION B3/SEC-R/13
+BILL NO. 3 - MEP WORKS
+-
+CARRIED TO GENERAL SUMMARY
+June 2023 B3/S/1 Rev.00GENERAL SUMMARYDEVELOPMENT OF DAMAC LAGOONS PARCEL-3 – ANDALUCIA IBIZA CLUSTER
+(TOTAL NOS 823) DUBAI, UAE
+IBIZA CLUSTER (PROTOTYPE TOWNHOUSES LTH-5H-E & LTH-4H-M)
+GENERAL SUMMARY
+TOTAL
+BILL NO. DESCRIPTION PAGE NO.
+(AED)
+BILL NO. 1 GENERAL REQUIREMENTS B1/10
+BILL NO. 2 TOWNHOUSE LTH-5H-E B2/S/1
+BILL NO. 3 TOWNHOUSE LTH-4H-M B3/S/1
+SUB-TOTAL
+Summary of Additional Town Houses (Total 823 Nos = 823-2=821 Nos)
+PROTOTYPE - LTH-5H-E 227 Nos -
+PROTOTYPE - LTH-4H-M 594 Nos -
+Adjustment Item (In percentage
+if any) - Add*/Deduct*…..%
+TOTAL AMOUNT OF TENDER
+AMOUNT IN WORDS
+AED……..……………………….………………………………
+………………………………………………………………..
+* Delete as applicable
+TOTAL GENERAL SUMMARY
+CARRIED TO FORM OF TENDER
+June 2023 GS/1 Rev.00

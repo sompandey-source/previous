@@ -1,0 +1,10 @@
+Material,Discipline,Emission_Factor,Unit
+Pump,HVAC,180,kgCO2e/unit
+Fan,HVAC,120,kgCO2e/unit
+Diffuser,HVAC,25,kgCO2e/unit
+Grille,HVAC,22,kgCO2e/unit
+Light,Electrical,15,kgCO2e/unit
+Switch,Electrical,5,kgCO2e/unit
+Socket,Electrical,6,kgCO2e/unit
+Pipe,Plumbing,8,kgCO2e/m
+Valve,Plumbing,12,kgCO2e/unit

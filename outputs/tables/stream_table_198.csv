@@ -1,0 +1,33 @@
+0,1,2,3,4
+,BOQ,,,
+Item,,Description,Quantity,Unit
+,Code,,,
+,,ELECTRICAL INSTALLATION (Cont'd),,
+,,Power Cables & Wires,,
+,,"Supply, install and connect/terminate including testing",,
+,,of cables all in accordance with the specifications and,,
+,,drawings.,,
+,,From KWh Meter,,
+A,D5020.30.260513,4C 16mm2 XLPE/SWA/PVC Cu. + 1C 16mm2 Y/G,,
+,,,13,m
+,,PVC Cu. As ECC to DB-GF,,
+,,From DB-GF,,
+B,D5020.30.260513,4 x 1C 16mm2 Cu./PVC + 1 x 1C 16mm2 Y/G,,
+,,,5,m
+,,Cu./PVC as ECC to DB-FF,,
+,,Ducts,,
+C,D5020.30.260536,100mm uPVC duct,17,m
+D,D5020.30.260536,50mm uPVC conduit,12,m
+E,D5020.30.260536,50mm PVC conduit,4,m
+,,Trunking,,
+F,D5020.30.260536,100 mm G.I trunking with cover,13,m
+,,Earthing System,,
+G,G4010.70.337900,"Supply, install and connect earthing systems including",,
+,,earth stranded bare copper conductor for earthing,,
+,,"network, connectors, clamps, test links, excavation and",,
+,,backfilling as mentioned on drawings. The earthing,,
+,,,1,Item
+,,system has to be installed for a perfect operation in,,
+,,accordance with the requirement of the Engineer and,,
+,,the Local Authorities and as per the specifications and,,
+,,drawings.,,

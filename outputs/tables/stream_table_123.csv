@@ -1,0 +1,35 @@
+0,1,2,3,4,5,6,7
+,BOQ,,,,,,
+Item,,Description,,,,Quantity,Unit
+,Code,,,,,,
+,,,BILL NO. 1 - PRELIMINARIES AND GENERAL,,,,
+,,REQUIREMENTS (CONT'D),,,,,
+,,,The Contractor shall allow for all necessary,,,,
+,,constructional plant including:,,,,,
+,,"Construction Plant, tools & machinery",,,,,
+,,,"Provide sufficient and necessary Cranes, Lifting",,,,
+,,,"equipment and small plant, power tools and tools",,,,
+A,Z1050.30.015400,Establishment,,,,1,Item
+B,Z1050.30.015400,Maintenance,,,,1,Item
+C,Z1050.30.015400,Removal and making good site,,,,1,Item
+,,Scaffolding,,,,,
+,,,Provide sufficient and necessary scaffolding,,,,
+D,Z1050.30.015423,Establishment,,,,1,Item
+E,Z1050.30.015423,Maintenance,,,,1,Item
+F,Z1050.30.015423,Removal and making good site,,,,1,Item
+,,,"Maintenance of existing services on, under or over",,,,
+,,the site,,,,,
+G,Z1050.10.015100,"Provide
+for
+maintenance
+of",existing,services,as,,
+,,,,,,1,Item
+,,specified,,,,,
+,,Performance Security,,,,,
+H,Z7070.PKG.MW.000000,,Performance Security in accordance with Conditions of,,,,
+,,,,,,1,Item
+,,"Contract,Clause 10",,,,,
+,,Advance Payment Guarantee,,,,,
+J,,Z7070.PKG.MW.000000 Advance Payment Security as may be required by the,,,,,
+,,,,,,1,Item
+,,Employer,,,,,

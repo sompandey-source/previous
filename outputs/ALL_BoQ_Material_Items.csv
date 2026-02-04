@@ -1,0 +1,18 @@
+Material_Code,Clean_Material_Name,Category,Discipline
+AUTO-DIFFUSER,Diffuser,Air Distribution,HVAC
+AUTO-GRILLE,Grille,Air Distribution,HVAC
+AUTO-DUCT,Duct,Air Distribution,HVAC
+AUTO-LOUVER,Louver,Air Distribution,HVAC
+AUTO-PIPE,Pipe,Plumbing Fixture,Plumbing
+AUTO-METER,Meter,Other,General
+AUTO-WC,Wc,Plumbing Fixture,Plumbing
+AUTO-BASIN,Basin,Plumbing Fixture,Plumbing
+AUTO-CISTERN,Cistern,Plumbing Fixture,Plumbing
+AUTO-VALVE,Valve,Plumbing Fixture,Plumbing
+AUTO-PUMP,Pump,Mechanical Equipment,HVAC
+AUTO-SWITCH,Switch,Electrical Device,Electrical
+AUTO-LIGHT,Light,Electrical Device,Electrical
+AUTO-SOCKET,Socket,Electrical Device,Electrical
+AUTO-FAN,Fan,Mechanical Equipment,HVAC
+AUTO-CABINET,Cabinet,Other,General
+AUTO-CABLE,Cable,Electrical Device,Electrical

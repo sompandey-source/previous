@@ -1,0 +1,23 @@
+0,1,2,3,4,5
+,BOQ,,,,
+Item,,Description,,Quantity,Unit
+,Code,,,,
+,,MECHANICAL INSTALLATION (Cont'd),,,
+,,HVAC (Cont'd),,,
+,,"Diffusers, Registers, and Grilles (Cont'd)",,,
+,,Supply Ceiling Diffusers (Ref.SD),,,
+A,D3060.10.233100,"Ref.SD1, 150 x 150mm",,5,No
+,,Return Ceiling Diffusers (Ref.RD),,,
+B,D3060.10.233100,"Ref.RD1, 150 x 150mm",,3,No
+,,Extract Air (Ref.ED),,,
+C,D3060.10.233100,"Ref.ED1, 150 x 150mm",,1,No
+D,D3060.10.233100,"Ref.ED2, 150mm dia",,3,No
+,,Extract Air Grille (Ref.EG),,,
+E,D3060.10.233100,Ref.EG-02,,1,No
+,,FA Sand Trap Louver (Flush Mounted),,,
+F,D3060.10.233100,300 x 300mm,,2,No
+G,D3060.10.233100,450 x 300mm,,2,No
+,,Exhuats Air Louver,,,
+H,D3060.10.233100,"Exhaust
+air duct with goose neck with stainless",steel,4,No
+,,insect wire mesh,,,

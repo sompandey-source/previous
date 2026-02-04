@@ -1,0 +1,30 @@
+0,1,2,3,4
+,BOQ,,,
+Item,,Description,Quantity,Unit
+,Code,,,
+,,MECHANICAL INSTALLATION (Cont'd),,
+,,HVAC (Cont'd),,
+,,Refrigerant Piping,,
+,,Supply and installation of copper pipes for refrigerant,,
+,,"piping, standard weight  including all fittings, brackets,",,
+,,"flanges, tees, expansion devices, hangers and",,
+,,accessories; all in accordance with the specification and,,
+,,drawings.,,
+A,D3050.233000,Refrigerant pipes,79,m
+,,Duct Works,,
+,,"Supply of pre-insulated air ducts, including seams,",,
+,,"joints, hangers, supports, splitter, turning vanes, elbows",,
+,,and  transformation complete with  all necessary,,
+,,"fittings, supports and accessories, all in accordance",,
+,,with the specifications and drawings.,,
+B,D3060.233000,Supply and return air ducts,32,m2
+C,D3060.233000,Fresh air ducts,4,m2
+D,D3060.233000,Exhaust ducts,5,m2
+,,"Installation of pre-insulated air ducts, including seams,",,
+,,"joints, hangers, supports, splitter, turning vanes, elbows",,
+,,and  transformation complete with  all necessary,,
+,,"fittings, supports and accessories, all in accordance",,
+,,with the specifications and drawings.,,
+E,D3060.233000,Supply and return air ducts,32,m2
+F,D3060.233000,Fresh air ducts,4,m2
+G,D3060.233000,Exhaust ducts,5,m2

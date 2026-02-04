@@ -1,0 +1,36 @@
+0,1,2,3,4
+,,SECTION R - ELECTRICAL INSTALLATION,,
+,BOQ,,,
+Item,,Description,Quantity,Unit
+,Code,,,
+,,ELECTRICAL INSTALLATION (Cont'd),,
+,,GENERAL,,
+A,60.600.6150.61500.01,"Allow for permits, fees, inspections associated with the",,
+,,electrical installations by relevant utility and statutory,,
+,,authorities,1,Item
+B,60.600.6150.61500.02,Allow for all protective and decorative painting and,,
+,,"cleaning of pipes, fittings and equipment.",,
+,,,1,Item
+C,60.600.6150.61500.03,"Allow for setting out works, marking positions of holes,",,
+,,mortices chases or the like.,1,Item
+D,60.600.6150.61500.04,Allow for testing and commissioning and production of,,
+,,test certificates.,,
+,,,1,Item
+E,60.600.6150.61500.05,"Allow for identification labels, plates, charts and",,
+,,"identification of plant, equipment, cable, switches and",,
+,,the likes.,,
+,,,1,Item
+F,60.600.6150.61500.06,Allow for provision of operating and maintenance,,
+,,manuals.,,
+,,,1,Item
+G,60.600.6150.61500.07,Allow for providing shop drawings and coordinated,,
+,,shop drawings.,,
+,,,1,Item
+H,60.600.6150.61500.08,Allow for instructing selected employer's personnel on,,
+,,all the aspects of the system and equipment.,,
+,,,1,Item
+J,60.600.6150.61500.09,Allow for all builder works in relation to electrical,,
+,,installations.,,
+,,,1,Item
+K,60.600.6150.61500.10,Allow for sealant for electrical services.,,
+,,,1,Item

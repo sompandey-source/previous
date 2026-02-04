@@ -1,0 +1,38 @@
+0,1,2,3,4
+,BOQ,,,
+Item,,Description,Quantity,Unit
+,Code,,,
+,,MECHANICAL INSTALLATION (Cont'd),,
+,,PLUMBING WORKS (Cont'd),,
+,,Hot Water System,,
+,,Supply and installation of Polypropylene pipes for hot,,
+,,"water distribution including, valves, fittings, fixtures,",,
+,,accessories and vents concealed or exposed all in,,
+,,accordance with the specification and drawings.,,
+A,D2010.40.221116,"Pipe, 15 mm diameter.",9,m
+B,D2010.40.221116,"Pipe, 20 mm diameter.",25,m
+C,D2010.40.221116,"Pipe, 25 mm diameter.",1,m
+D,D2010.40.221116,"Pipe, 32 mm diameter.",16,m
+,,Supply and installation of insulation for hot water pipes,,
+,,all in accordance with the specification and drawings.,,
+E,D2010.40.221116,"Pipe, 15 mm diameter.",9,m
+F,D2010.40.221116,"Pipe, 20 mm diameter.",25,m
+G,D2010.40.221116,"Pipe, 25 mm diameter.",1,m
+H,D2010.40.221116,"Pipe, 32 mm diameter.",16,m
+,,PEX pipes,,
+,,Supply and installation of PEX pipes including PVC,,
+,,"sleeves,  fittings and accessories for concealed or",,
+,,"exposed installations, thermal expansion joints, all in",,
+,,accordance with specification and drawings.,,
+J,D2010.40.221116,Pipe; 16mm diameter,91,m
+K,D2010.40.221116,Pipe; 20mm diameter,5,m
+,,Plumbing Valves,,
+,,"Supply and installation of following valves, complete",,
+,,with all accessories all in accordance with the,,
+,,specifications and drawings.,,
+,,Isolation Valve,,
+L,D2010.221100,15 mm diameter,2,No
+M,D2010.221100,20 mm diameter,12,No
+N,D2010.221100,25 mm diameter,6,No
+P,D2010.221100,32 mm diameter,2,No
+Q,D2010.221100,40 mm diameter (NC),1,No

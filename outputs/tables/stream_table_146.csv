@@ -1,0 +1,38 @@
+0,1,2,3,4,5
+,BOQ,,,,
+Item,,Description,,Quantity,Unit
+,Code,,,,
+,,MECHANICAL INSTALLATION (Cont'd),,,
+,,PLUMBING WORKS,,,
+,,Water Main Connection,,,
+A,D2010.40.221116,"Allow for
+connection
+to DEWA main
+line","all
+in",1,Item
+,,accordance with the specifications and drawings.,,,
+,,Water Meter,,,
+B,D2010.40.221116,"Installation only of DEWA main water meter, complete",,,
+,,"with
+all
+accessories
+in
+accordance
+with",the,,
+,,specifications and drawings and as required by DEWA.,,1,Item
+,,All access requirements to be as per DEWA standards.,,,
+,,Water Distribution Piping,,,
+,,Cold Water System,,,
+,,Supply and installation of Polypropylene pipes for cold,,,
+,,"water distribution including valves, fittings, fixtures,",,,
+,,accessories and vents concealed or exposed all in,,,
+,,accordance with the specification and drawings.,,,
+C,D2010.40.221116,"Pipe, 15 mm diameter.",,20,m
+D,D2010.40.221116,"Pipe, 20 mm diameter.",,23,m
+E,D2010.40.221116,"Pipe, 25 mm diameter.",,23,m
+F,D2010.40.221116,"Pipe, 32 mm diameter.",,11,m
+G,D2010.40.221116,"Pipe, 40 mm diameter.",,6,m
+H,D2010.40.221116,Pipe; 15mm diameter  below ground,,13,m
+J,D2010.40.221116,Pipe; 32mm diameter below ground (Filling line),,11,m
+K,D2010.40.221116,Pipe; 40mm diameter below ground,,5,m
+L,D2010.40.221116,Pipe; 50mm diameter below ground (Suction line),,3,m

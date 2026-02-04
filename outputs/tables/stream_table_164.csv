@@ -1,0 +1,35 @@
+0,1,2,3,4
+,BOQ,,,
+Item,,Description,Quantity,Unit
+,Code,,,
+,,ELECTRICAL INSTALLATION (Cont'd),,
+,,TELEPHONE & INTERCOM SYSTEM,,
+,,"Supply, install, test, telephone system connect and",,
+,,"commission inclusive of all cabling and containment,",,
+,,socket outlets all in accordance with the relevant,,
+,,"service provider's regulations, rules, recommendation",,
+,,and requirements and in accordance with the,,
+,,specifications and drawings.,,
+A,D6010.10.272100,Single RJ45 Telephone/Data Outlet,6,No
+B,D6010.10.272100,Double RJ45 Outlet (Tel/Data),1,No
+C,D6010.10.272100,WIFI outlet connection with CAT6 cable and RJ45 plug,,
+,,,3,No
+,,only without cover plate (WAP by final user),,
+D,D6010.10.272100,"Intercom outlet provision only (25mm PVC conduit,",,
+,,,1,No
+,,pull rope and cover plate),,
+E,D6010.10.272100,Intercom entrance outlet provision only (25mm PVC,,
+,,,1,No
+,,"conduit, pull rope and cover plate)",,
+F,D6010.10.272100,12U Cabinet (450 x 450 x 150mm),1,No
+G,D6010.10.272100,Telephone junction box (225 x 225 x 75mm),2,No
+,,Ducts / Conduits,,
+H,D6010.10.272100,2nos. 50mm dia underground UPVC duct with 6mm,,
+,,"nylon
+rope
+concrete
+encasement
+(by
+others)
+for",,
+,,incoming Tel. Cable,13,m
